@@ -1,0 +1,62 @@
+{
+ "format": 1,
+ "mods": [
+  {
+   "id": "elderwood",
+   "name": {
+    "en": "Elderwood: Age of the Ember Crown",
+    "tr": "Kadim Orman: Kor Taç Çağı"
+   },
+   "author": "Throneborn team",
+   "version": "1.0",
+   "tags": [
+    "fantasy",
+    "total conversion",
+    "story"
+   ],
+   "description": {
+    "en": "High fantasy total conversion: forest elves, mountain dwarves, the last kingdom of men, plains riders and the Ember King's dark legions. New map, realms, lords, troop trees, legendary items and a six-step storyline.",
+    "tr": "Yüksek fantazi dönüşüm modu: orman elfleri, dağ cüceleri, insanların son krallığı, ova atlıları ve Kor Kral'ın kara lejyonları. Yeni harita, krallıklar, lordlar, asker ağaçları, efsanevi eşyalar ve altı adımlı bir hikâye."
+   },
+   "url": "https://raw.githubusercontent.com/albayemre-maker/throneborn-mods/main/mods/elderwood.json"
+  },
+  {
+   "id": "ashen_crowns",
+   "name": {
+    "en": "Crowns of Ash: The Hollow Throne",
+    "tr": "Kül Taçlar: Boş Taht"
+   },
+   "author": "Throneborn team",
+   "version": "1.0",
+   "tags": [
+    "grim feudal",
+    "total conversion",
+    "story"
+   ],
+   "description": {
+    "en": "Grim feudal total conversion: the king is dead and six great houses fight over the Hollow Throne. New map, houses, lords, troop trees, house gear, a stone keep for your fiefs and a six-step storyline.",
+    "tr": "Karanlık feodal dönüşüm modu: kral öldü, altı büyük hanedan Boş Taht için savaşıyor. Yeni harita, hanedanlar, lordlar, asker ağaçları, hanedan teçhizatı, tımarlar için taş burç ve altı adımlı bir hikâye."
+   },
+   "url": "https://raw.githubusercontent.com/albayemre-maker/throneborn-mods/main/mods/ashen_crowns.json"
+  },
+  {
+   "id": "sis_diyari",
+   "name": {
+    "en": "Realm of Mists (example)",
+    "tr": "Sis Diyarı (örnek mod)"
+   },
+   "author": "Throneborn team",
+   "version": "1.0",
+   "tags": [
+    "example",
+    "total conversion",
+    "story"
+   ],
+   "description": {
+    "en": "Example mod from the modding guide: five realms, amber trade, a stone keep and a five-step storyline that uses every quest goal.",
+    "tr": "Mod rehberinin örnek modu: beş krallık, kehribar ticareti, taş burç ve bütün görev hedeflerini kullanan beş adımlı bir hikâye."
+   },
+   "url": "https://raw.githubusercontent.com/albayemre-maker/throneborn-mods/main/mods/sis_diyari.zip"
+  }
+ ]
+}
