@@ -1,7 +1,7 @@
 {
  "id": "seven_kingdoms",
  "format": 1,
- "version": "1.0",
+ "version": "1.1",
  "author": "albayemre-maker",
  "name": {
   "en": "Seven Kingdoms",
@@ -1427,12 +1427,6 @@
    }
   },
   "lord_gear": {
-   "weapon": [
-    "w_short",
-    "w_long",
-    "w_bastard",
-    "w_ice"
-   ],
    "armor": [
     "a_coat",
     "a_mail",
@@ -1456,7 +1450,15 @@
     "s_kite",
     "s_heater",
     "s_lord"
-   ]
+   ],
+   "weapons": {
+    "sword": [
+     "w_short",
+     "w_long",
+     "w_bastard",
+     "w_ice"
+    ]
+   }
   },
   "quests": {
    "sk1": {
