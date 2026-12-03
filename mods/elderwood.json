@@ -1,0 +1,845 @@
+{
+ "id": "elderwood",
+ "format": 1,
+ "version": "1.0",
+ "author": "Throneborn team",
+ "name": {
+  "en": "Elderwood: Age of the Ember Crown",
+  "tr": "Kadim Orman: Kor Taç Çağı"
+ },
+ "description": {
+  "en": "High fantasy total conversion: forest elves, mountain dwarves, the last kingdom of men, plains riders and the Ember King's dark legions. New map, realms, lords, troop trees, legendary items and a six-step storyline.",
+  "tr": "Yüksek fantazi dönüşüm modu: orman elfleri, dağ cüceleri, insanların son krallığı, ova atlıları ve Kor Kral'ın kara lejyonları. Yeni harita, krallıklar, lordlar, asker ağaçları, efsanevi eşyalar ve altı adımlı bir hikâye."
+ },
+ "world": {
+  "seed": 7719
+ },
+ "replace": [
+  "cultures",
+  "places",
+  "lord_names",
+  "soldier_names"
+ ],
+ "tables": {
+  "cultures": {
+   "sylvaran": {
+    "inherit": "elvan",
+    "biome": "forest",
+    "grid": [
+     0,
+     1
+    ],
+    "color": "#2f6b3a",
+    "color2": "#d9e8c8",
+    "trim": "#e8d48a",
+    "skin": "#f2dcc4",
+    "beards": [
+     "#e8d9b0"
+    ],
+    "w": [
+     "spear",
+     "sword",
+     "bow",
+     "spear",
+     "bow"
+    ],
+    "cav2": "harch",
+    "mods": {
+     "arch_dmg": 3,
+     "arch_rng": 90,
+     "speed": 12,
+     "inf_hp": -4
+    }
+   },
+   "durnhold": {
+    "inherit": "nordvik",
+    "biome": "snow",
+    "grid": [
+     1,
+     0
+    ],
+    "color": "#5a4632",
+    "color2": "#c9a24a",
+    "trim": "#e0b450",
+    "skin": "#e8c4a4",
+    "beards": [
+     "#8a4a20",
+     "#3a2a1a",
+     "#b0a090"
+    ],
+    "w": [
+     "spear",
+     "axe",
+     "crossbow",
+     "spear",
+     "axe"
+    ],
+    "armor2": "plate",
+    "mods": {
+     "inf_armor": 3,
+     "inf_hp": 14,
+     "speed": -8,
+     "cav_armor": 2
+    }
+   },
+   "westmarch": {
+    "inherit": "aldren",
+    "biome": "grass",
+    "grid": [
+     1,
+     1
+    ],
+    "color": "#1f3f7a",
+    "color2": "#eef0f4",
+    "trim": "#c8c8d0",
+    "mods": {
+     "cav_atk": 2,
+     "inf_armor": 1,
+     "cav_hp": 12
+    }
+   },
+   "talvari": {
+    "inherit": "altun",
+    "biome": "steppe",
+    "grid": [
+     2,
+     1
+    ],
+    "color": "#7a5a1f",
+    "color2": "#2f7a3a",
+    "trim": "#f0d070",
+    "cav2": "cav",
+    "w": [
+     "spear",
+     "sword",
+     "bow",
+     "lance",
+     "lance"
+    ],
+    "mods": {
+     "cav_speed": 20,
+     "cav_atk": 3
+    }
+   },
+   "vorlath": {
+    "inherit": "tazrit",
+    "biome": "arid",
+    "grid": [
+     2,
+     2
+    ],
+    "color": "#1a1414",
+    "color2": "#a0201a",
+    "trim": "#e05020",
+    "skin": "#d8c0b0",
+    "armor2": "plate",
+    "mods": {
+     "inf_atk": 3,
+     "inf_armor": 2,
+     "cav_armor": 2
+    }
+   },
+   "gorrak": {
+    "inherit": "karayel",
+    "biome": "desert",
+    "grid": [
+     3,
+     2
+    ],
+    "color": "#4a3a2a",
+    "color2": "#8a2a1a",
+    "trim": "#b0a070",
+    "skin": "#8a9a6a",
+    "beards": [
+     "#2a2a1a"
+    ],
+    "w": [
+     "spear",
+     "axe",
+     "bow",
+     "sabre",
+     "axe"
+    ],
+    "mods": {
+     "inf_atk": 4,
+     "inf_hp": 18,
+     "inf_armor": -1,
+     "arch_dmg": -1
+    }
+   }
+  },
+  "places": {
+   "sylvaran": [
+    "Aelmirith",
+    "Thaliond",
+    "Caer Lune",
+    "Silverfern",
+    "Mossglade",
+    "Dewhollow",
+    "Lindarel"
+   ],
+   "durnhold": [
+    "Khar Durn",
+    "Ironvault",
+    "Grimhallow",
+    "Deepdelve",
+    "Stonebrook",
+    "Emberforge",
+    "Coldhearth"
+   ],
+   "westmarch": [
+    "Valmora",
+    "Highmere",
+    "Ravensford",
+    "Ashvale",
+    "Millbridge",
+    "Oakshaw",
+    "Fenwick"
+   ],
+   "talvari": [
+    "Eldmark",
+    "Windhall",
+    "Goldmeadow",
+    "Thornfield",
+    "Hoofmere",
+    "Greenhallow",
+    "Brightwater"
+   ],
+   "vorlath": [
+    "Nar Vorath",
+    "Cinderspire",
+    "Blackgate",
+    "Ashpit",
+    "Gloomfen",
+    "Scorchmoor",
+    "Duskwallow"
+   ],
+   "gorrak": [
+    "Gor Kazzak",
+    "Skull Rock",
+    "Bonepit",
+    "Redsand",
+    "Dustcamp",
+    "Rotwell",
+    "Vulturemaw"
+   ]
+  },
+  "lord_names": {
+   "sylvaran": [
+    "Queen Ylvaine",
+    "Caelorin",
+    "Ithriel",
+    "Faelan",
+    "Mirethil",
+    "Saelwyn"
+   ],
+   "durnhold": [
+    "King Brakk Anvilborn",
+    "Dorrin",
+    "Hilda Stonehand",
+    "Gundar",
+    "Tarn Ashfist",
+    "Borla"
+   ],
+   "westmarch": [
+    "King Aldric IV",
+    "Lady Seraphine",
+    "Sir Roderick",
+    "Lord Halvard",
+    "Lady Elowen",
+    "Sir Garrow"
+   ],
+   "talvari": [
+    "High Rider Osmund",
+    "Haldis",
+    "Bram Swift",
+    "Windra",
+    "Ostric",
+    "Theldwyn"
+   ],
+   "vorlath": [
+    "The Ember King",
+    "Morgrath",
+    "Lady Vexis",
+    "Kael the Burnt",
+    "Sorrowmaw",
+    "Draven Ash"
+   ],
+   "gorrak": [
+    "Warlord Ugrak",
+    "Grashnak",
+    "Mok Bonecrusher",
+    "Zargha",
+    "Throk",
+    "Ruzgul"
+   ]
+  },
+  "soldier_names": {
+   "sylvaran": [
+    "Aerin",
+    "Belthis",
+    "Caelen",
+    "Daerion",
+    "Elvar",
+    "Faerin",
+    "Ithan",
+    "Sorel",
+    "Ilmar",
+    "Nysse",
+    "Mirae",
+    "Naeth"
+   ],
+   "durnhold": [
+    "Barek",
+    "Doln",
+    "Grum",
+    "Hadra",
+    "Korv",
+    "Hrolf",
+    "Murn",
+    "Tovra",
+    "Ulf",
+    "Brokk",
+    "Skeld",
+    "Agna"
+   ],
+   "westmarch": [
+    "Alden",
+    "Bran",
+    "Cedric",
+    "Doran",
+    "Edwin",
+    "Gareth",
+    "Hal",
+    "Jory",
+    "Kell",
+    "Merrick",
+    "Ned",
+    "Owen"
+   ],
+   "talvari": [
+    "Aethel",
+    "Bram",
+    "Ceorl",
+    "Dunstan",
+    "Eadric",
+    "Fenn",
+    "Garet",
+    "Holt",
+    "Leof",
+    "Osgar",
+    "Wulf",
+    "Radan"
+   ],
+   "vorlath": [
+    "Ashk",
+    "Brask",
+    "Cind",
+    "Drok",
+    "Grath",
+    "Hesk",
+    "Kurz",
+    "Morth",
+    "Vask",
+    "Skarn",
+    "Vrel",
+    "Zul"
+   ],
+   "gorrak": [
+    "Bruk",
+    "Dush",
+    "Grub",
+    "Hruk",
+    "Krag",
+    "Lug",
+    "Mog",
+    "Narz",
+    "Ruk",
+    "Shag",
+    "Ugl",
+    "Zog"
+   ],
+   "bandit": [
+    "Grim",
+    "Rook",
+    "Snag",
+    "Toller",
+    "Wat",
+    "Mud"
+   ]
+  },
+  "items": {
+   "w_starblade": {
+    "inherit": "w_master",
+    "price": 2600,
+    "atk": 12,
+    "crit": 9,
+    "dodge": 3,
+    "spd": 0.85
+   },
+   "w_runeaxe": {
+    "inherit": "w_greataxe",
+    "price": 2500,
+    "q": 4,
+    "atk": 16,
+    "armor": 2
+   },
+   "a_starmail": {
+    "inherit": "a_mail",
+    "price": 2900,
+    "q": 4,
+    "armor": 10,
+    "dodge": 6,
+    "hp": 15
+   },
+   "h_runehelm": {
+    "inherit": "h_great",
+    "price": 1400,
+    "q": 4,
+    "armor": 7,
+    "hp": 10
+   },
+   "r_starbow": {
+    "inherit": "r_eagle",
+    "price": 2400,
+    "ranged": 11,
+    "crit": 8
+   },
+   "t_embershard": {
+    "inherit": "t_amulet",
+    "price": 1800,
+    "q": 4,
+    "atk": 3,
+    "crit": 5,
+    "hp": -10
+   }
+  },
+  "troops": {
+   "sylvaran_arch2": {
+    "ranged": 14,
+    "range": 610
+   },
+   "durnhold_cav1": {
+    "speed": 110
+   },
+   "durnhold_cav2": {
+    "speed": 120,
+    "armor": 9
+   },
+   "vorlath_inf2": {
+    "hp": 80
+   },
+   "gorrak_inf2": {
+    "atk": 15,
+    "hp": 78,
+    "armor": 3
+   }
+  },
+  "quests": {
+   "ec1": {
+    "title": "SQ_EC1",
+    "text": "SQ_EC1_T",
+    "done": "SQ_EC1_D",
+    "goal": "visit",
+    "place": "Valmora",
+    "day": 1,
+    "reward": {
+     "gold": 120,
+     "xp": 60
+    }
+   },
+   "ec2": {
+    "title": "SQ_EC2",
+    "text": "SQ_EC2_T",
+    "done": "SQ_EC2_D",
+    "after": [
+     "ec1"
+    ],
+    "goal": "win",
+    "n": 3,
+    "reward": {
+     "xp": 150,
+     "renown": 10
+    }
+   },
+   "ec3": {
+    "title": "SQ_EC3",
+    "text": "SQ_EC3_T",
+    "done": "SQ_EC3_D",
+    "after": [
+     "ec2"
+    ],
+    "goal": "deliver",
+    "good": "iron",
+    "n": 10,
+    "place": "Khar Durn",
+    "days": 40,
+    "reward": {
+     "item": "w_runeaxe",
+     "renown": 10
+    }
+   },
+   "ec4": {
+    "title": "SQ_EC4",
+    "text": "SQ_EC4_T",
+    "done": "SQ_EC4_D",
+    "after": [
+     "ec3"
+    ],
+    "goal": "visit",
+    "place": "Aelmirith",
+    "level": 5,
+    "reward": {
+     "item": "a_starmail",
+     "troops": {
+      "sylvaran_arch2": 4
+     }
+    }
+   },
+   "ec5": {
+    "title": "SQ_EC5",
+    "text": "SQ_EC5_T",
+    "done": "SQ_EC5_D",
+    "after": [
+     "ec4"
+    ],
+    "goal": "win",
+    "kind": "lord",
+    "n": 5,
+    "reward": {
+     "gold": 1500,
+     "renown": 40,
+     "item": "h_runehelm"
+    }
+   },
+   "ec6": {
+    "title": "SQ_EC6",
+    "text": "SQ_EC6_T",
+    "done": "SQ_EC6_D",
+    "after": [
+     "ec5"
+    ],
+    "goal": "renown",
+    "n": 150,
+    "reward": {
+     "gold": 3000,
+     "item": "t_embershard"
+    }
+   }
+  }
+ },
+ "strings": {
+  "CULT_SYLVARAN": {
+   "en": "Sylvaran",
+   "tr": "Silvaran"
+  },
+  "KING_SYLVARAN": {
+   "en": "Realm of the Sylvaran",
+   "tr": "Silvaran Diyarı"
+  },
+  "CULT_SYLVARAN_DESC": {
+   "en": "Ageless forest folk. Peerless archers who strike from the trees and vanish.",
+   "tr": "Yaşlanmayan orman halkı. Ağaçların arasından vurup kaybolan eşsiz okçular."
+  },
+  "T_SYLVARAN_INF1": {
+   "en": "Glade Warden",
+   "tr": "Koru Bekçisi"
+  },
+  "T_SYLVARAN_INF2": {
+   "en": "Leafblade",
+   "tr": "Yaprakkılıç"
+  },
+  "T_SYLVARAN_ARCH1": {
+   "en": "Sylvan Hunter",
+   "tr": "Orman Avcısı"
+  },
+  "T_SYLVARAN_ARCH2": {
+   "en": "Starshot Archer",
+   "tr": "Yıldızok Okçusu"
+  },
+  "T_SYLVARAN_CAV1": {
+   "en": "Deer Rider",
+   "tr": "Geyik Süvarisi"
+  },
+  "T_SYLVARAN_CAV2": {
+   "en": "Moonrider",
+   "tr": "Ay Süvarisi"
+  },
+  "CULT_DURNHOLD": {
+   "en": "Durnhold",
+   "tr": "Durnhold"
+  },
+  "KING_DURNHOLD": {
+   "en": "Hold of Durnhold",
+   "tr": "Durnhold Yurdu"
+  },
+  "CULT_DURNHOLD_DESC": {
+   "en": "Stout mountain clans of the deep halls. Slow, stubborn and armoured like anvils.",
+   "tr": "Derin salonların bodur dağ boyları. Yavaş, inatçı ve örs gibi zırhlı."
+  },
+  "T_DURNHOLD_INF1": {
+   "en": "Hold Guard",
+   "tr": "Yurt Muhafızı"
+  },
+  "T_DURNHOLD_INF2": {
+   "en": "Anvil Breaker",
+   "tr": "Örskıran"
+  },
+  "T_DURNHOLD_ARCH1": {
+   "en": "Tunnel Bolter",
+   "tr": "Tünel Okçusu"
+  },
+  "T_DURNHOLD_ARCH2": {
+   "en": "Rune Crossbow",
+   "tr": "Rünlü Arbaletçi"
+  },
+  "T_DURNHOLD_CAV1": {
+   "en": "Ram Rider",
+   "tr": "Koç Süvarisi"
+  },
+  "T_DURNHOLD_CAV2": {
+   "en": "Iron Thane",
+   "tr": "Demir Beyi"
+  },
+  "CULT_WESTMARCH": {
+   "en": "Westmarch",
+   "tr": "Batıyaka"
+  },
+  "KING_WESTMARCH": {
+   "en": "Kingdom of Westmarch",
+   "tr": "Batıyaka Krallığı"
+  },
+  "CULT_WESTMARCH_DESC": {
+   "en": "The last great kingdom of men, holding the middle lands with knights and walls.",
+   "tr": "İnsanların son büyük krallığı; orta toprakları şövalyeler ve surlarla tutar."
+  },
+  "T_WESTMARCH_INF1": {
+   "en": "March Levy",
+   "tr": "Sınır Erleri"
+  },
+  "T_WESTMARCH_INF2": {
+   "en": "Shieldsworn",
+   "tr": "Kalkan Yeminlisi"
+  },
+  "T_WESTMARCH_ARCH1": {
+   "en": "Bowman of the March",
+   "tr": "Sınır Okçusu"
+  },
+  "T_WESTMARCH_ARCH2": {
+   "en": "Longbowman",
+   "tr": "Uzun Yaycı"
+  },
+  "T_WESTMARCH_CAV1": {
+   "en": "Outrider",
+   "tr": "Öncü Atlı"
+  },
+  "T_WESTMARCH_CAV2": {
+   "en": "Knight of the Silver Tree",
+   "tr": "Gümüş Ağaç Şövalyesi"
+  },
+  "CULT_TALVARI": {
+   "en": "Talvari",
+   "tr": "Talvar"
+  },
+  "KING_TALVARI": {
+   "en": "Talvari Horse-Lands",
+   "tr": "Talvar Atlı Yurdu"
+  },
+  "CULT_TALVARI_DESC": {
+   "en": "Free riders of the golden plains. Their lance charges shake the earth.",
+   "tr": "Altın ovaların özgür atlıları. Mızrak hücumları yeri sarsar."
+  },
+  "T_TALVARI_INF1": {
+   "en": "Plains Spear",
+   "tr": "Ova Mızrakçısı"
+  },
+  "T_TALVARI_INF2": {
+   "en": "Hall Guard",
+   "tr": "Otağ Muhafızı"
+  },
+  "T_TALVARI_ARCH1": {
+   "en": "Plains Archer",
+   "tr": "Ova Okçusu"
+  },
+  "T_TALVARI_ARCH2": {
+   "en": "Horse Archer",
+   "tr": "Atlı Okçu"
+  },
+  "T_TALVARI_CAV1": {
+   "en": "Herd Rider",
+   "tr": "Sürü Atlısı"
+  },
+  "T_TALVARI_CAV2": {
+   "en": "Lance of the Plains",
+   "tr": "Ova Mızrağı"
+  },
+  "CULT_VORLATH": {
+   "en": "Vorlath",
+   "tr": "Vorlath"
+  },
+  "KING_VORLATH": {
+   "en": "The Ashen Dominion",
+   "tr": "Kül Hâkimiyeti"
+  },
+  "CULT_VORLATH_DESC": {
+   "en": "The Ember King's black legions. Cruel, well drilled and clad in dark steel.",
+   "tr": "Kor Kral'ın kara lejyonları. Acımasız, talimli ve kara çeliğe bürünmüş."
+  },
+  "T_VORLATH_INF1": {
+   "en": "Ash Thrall",
+   "tr": "Kül Kölesi"
+  },
+  "T_VORLATH_INF2": {
+   "en": "Black Legionary",
+   "tr": "Kara Lejyoner"
+  },
+  "T_VORLATH_ARCH1": {
+   "en": "Cinder Archer",
+   "tr": "Kor Okçusu"
+  },
+  "T_VORLATH_ARCH2": {
+   "en": "Dread Bowman",
+   "tr": "Dehşet Okçusu"
+  },
+  "T_VORLATH_CAV1": {
+   "en": "Ash Rider",
+   "tr": "Kül Atlısı"
+  },
+  "T_VORLATH_CAV2": {
+   "en": "Ember Knight",
+   "tr": "Kor Şövalyesi"
+  },
+  "CULT_GORRAK": {
+   "en": "Gorrak",
+   "tr": "Gorrak"
+  },
+  "KING_GORRAK": {
+   "en": "Gorrak Warbands",
+   "tr": "Gorrak Savaş Boyları"
+  },
+  "CULT_GORRAK_DESC": {
+   "en": "Tusked raiders of the burning sands, sworn to the Ember King. Huge, fierce and reckless.",
+   "tr": "Yanık kumların dişli akıncıları, Kor Kral'a bağlı. İri, vahşi ve gözü kara."
+  },
+  "T_GORRAK_INF1": {
+   "en": "Tusk Raider",
+   "tr": "Dişli Akıncı"
+  },
+  "T_GORRAK_INF2": {
+   "en": "Skullsplitter",
+   "tr": "Kafatası Yaran"
+  },
+  "T_GORRAK_ARCH1": {
+   "en": "Sling Brute",
+   "tr": "Sapancı Zorba"
+  },
+  "T_GORRAK_ARCH2": {
+   "en": "Bone Archer",
+   "tr": "Kemik Okçu"
+  },
+  "T_GORRAK_CAV1": {
+   "en": "Wolf Rider",
+   "tr": "Kurt Binicisi"
+  },
+  "T_GORRAK_CAV2": {
+   "en": "Warboss",
+   "tr": "Savaş Ağası"
+  },
+  "IT_W_STARBLADE": {
+   "en": "Starblade",
+   "tr": "Yıldız Kılıcı"
+  },
+  "IT_W_RUNEAXE": {
+   "en": "Rune-axe of the Deep",
+   "tr": "Derinlerin Rünlü Baltası"
+  },
+  "IT_A_STARMAIL": {
+   "en": "Starmail Hauberk",
+   "tr": "Yıldız Örgüsü Zırh"
+  },
+  "IT_H_RUNEHELM": {
+   "en": "Runeward Helm",
+   "tr": "Rün Muhafız Miğferi"
+  },
+  "IT_R_STARBOW": {
+   "en": "Starshot Bow",
+   "tr": "Yıldızok Yayı"
+  },
+  "IT_T_EMBERSHARD": {
+   "en": "Ember Shard",
+   "tr": "Kor Parçası"
+  },
+  "SQ_EC1": {
+   "en": "Whispers from the East",
+   "tr": "Doğudan Fısıltılar"
+  },
+  "SQ_EC1_T": {
+   "en": "Smoke rises over the Ashen Dominion and the Ember King stirs. Carry word of it to King Aldric in Valmora.",
+   "tr": "Kül Hâkimiyeti'nin üstünde duman yükseliyor, Kor Kral uyanıyor. Haberi Valmora'daki Kral Aldric'e götür."
+  },
+  "SQ_EC1_D": {
+   "en": "Aldric listens gravely. 'If the Ember King rises, no realm stands alone.'",
+   "tr": "Aldric ağır ağır dinliyor: 'Kor Kral kalkarsa hiçbir diyar yalnız ayakta kalamaz.'"
+  },
+  "SQ_EC2": {
+   "en": "Ash on the Wind",
+   "tr": "Rüzgârda Kül"
+  },
+  "SQ_EC2_T": {
+   "en": "Raiders are testing the borders. Win three battles to prove the realms can still fight.",
+   "tr": "Akıncılar sınırları yokluyor. Diyarların hâlâ savaşabildiğini göstermek için üç savaş kazan."
+  },
+  "SQ_EC2_D": {
+   "en": "Three victories. Word of your sword spreads along the roads.",
+   "tr": "Üç zafer. Kılıcının adı yollarda duyuluyor."
+  },
+  "SQ_EC3": {
+   "en": "The Dwarf-King's Price",
+   "tr": "Cüce Kralın Bedeli"
+  },
+  "SQ_EC3_T": {
+   "en": "King Brakk will forge arms against the Ember King, but his forges are cold. Bring 10 iron to Khar Durn.",
+   "tr": "Kral Brakk Kor Kral'a karşı silah dövecek ama ocakları soğuk. Khar Durn'a 10 demir götür."
+  },
+  "SQ_EC3_D": {
+   "en": "The forges roar again. Brakk hands you an axe still warm from the anvil.",
+   "tr": "Ocaklar yeniden gürlüyor. Brakk örsten yeni çıkmış bir balta uzatıyor."
+  },
+  "SQ_EC4": {
+   "en": "The Starlight Council",
+   "tr": "Yıldız Işığı Meclisi"
+  },
+  "SQ_EC4_T": {
+   "en": "Queen Ylvaine calls a council in Aelmirith. Only a proven captain (level 5) will be heard.",
+   "tr": "Kraliçe Ylvaine Aelmirith'te meclis topluyor. Yalnızca kendini kanıtlamış bir komutan (5. seviye) dinlenecek."
+  },
+  "SQ_EC4_D": {
+   "en": "The Sylvaran swear to march. Ylvaine lends you her finest archers.",
+   "tr": "Silvaranlar yürümeye yemin ediyor. Ylvaine sana en iyi okçularını veriyor."
+  },
+  "SQ_EC5": {
+   "en": "Break the Ember Host",
+   "tr": "Kor Ordusunu Kır"
+  },
+  "SQ_EC5_T": {
+   "en": "The Ember King's captains ride out. Defeat five lords in battle.",
+   "tr": "Kor Kral'ın komutanları yola çıktı. Savaşta beş lordu yen."
+  },
+  "SQ_EC5_D": {
+   "en": "The black legions reel back toward Nar Vorath.",
+   "tr": "Kara lejyonlar Nar Vorath'a doğru geri çekiliyor."
+  },
+  "SQ_EC6": {
+   "en": "The Crown Unmade",
+   "tr": "Bozulan Taç"
+  },
+  "SQ_EC6_T": {
+   "en": "Songs of you are sung in every hall. When your renown reaches 150, the free realms will follow you against the Ember Crown.",
+   "tr": "Her salonda senin türkülerin söyleniyor. Ünün 150'ye ulaşınca özgür diyarlar Kor Taç'a karşı seni izleyecek."
+  },
+  "SQ_EC6_D": {
+   "en": "The free realms rally to your banner. Whatever comes, the Age of the Ember Crown is ending.",
+   "tr": "Özgür diyarlar sancağının altında toplanıyor. Ne olursa olsun, Kor Taç Çağı sona eriyor."
+  }
+ }
+}

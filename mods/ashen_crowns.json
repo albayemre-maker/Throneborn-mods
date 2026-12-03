@@ -1,0 +1,798 @@
+{
+ "id": "ashen_crowns",
+ "format": 1,
+ "version": "1.0",
+ "author": "Throneborn team",
+ "name": {
+  "en": "Crowns of Ash: The Hollow Throne",
+  "tr": "Kül Taçlar: Boş Taht"
+ },
+ "description": {
+  "en": "Grim feudal total conversion: the king is dead and six great houses fight over the Hollow Throne. New map, houses, lords, troop trees, house gear, a stone keep for your fiefs and a six-step storyline.",
+  "tr": "Karanlık feodal dönüşüm modu: kral öldü, altı büyük hanedan Boş Taht için savaşıyor. Yeni harita, hanedanlar, lordlar, asker ağaçları, hanedan teçhizatı, tımarlar için taş burç ve altı adımlı bir hikâye."
+ },
+ "world": {
+  "seed": 4242
+ },
+ "replace": [
+  "cultures",
+  "places",
+  "lord_names",
+  "soldier_names"
+ ],
+ "tables": {
+  "cultures": {
+   "varrow": {
+    "inherit": "nordvik",
+    "biome": "snow",
+    "grid": [
+     1,
+     0
+    ],
+    "color": "#6a7280",
+    "color2": "#e8ecf0",
+    "trim": "#a0a8b0",
+    "mods": {
+     "inf_hp": 10,
+     "inf_armor": 1,
+     "speed": 4
+    }
+   },
+   "aurel": {
+    "inherit": "aldren",
+    "biome": "grass",
+    "grid": [
+     0,
+     1
+    ],
+    "color": "#a07a1a",
+    "color2": "#7a1a1a",
+    "trim": "#f0d060",
+    "mods": {
+     "cav_atk": 3,
+     "cav_armor": 2,
+     "cav_hp": 14
+    }
+   },
+   "calder": {
+    "inherit": "brannoch",
+    "biome": "forest",
+    "grid": [
+     1,
+     1
+    ],
+    "color": "#1a4a6a",
+    "color2": "#c0d0d8",
+    "trim": "#d0c090",
+    "w": [
+     "spear",
+     "sword",
+     "crossbow",
+     "spear",
+     "lance"
+    ],
+    "mods": {
+     "arch_dmg": 2,
+     "inf_atk": 2
+    }
+   },
+   "crown": {
+    "inherit": "castavera",
+    "biome": "olive",
+    "grid": [
+     1,
+     2
+    ],
+    "color": "#4a1a5a",
+    "color2": "#e0c060",
+    "trim": "#f0e0a0",
+    "armor2": "plate",
+    "mods": {
+     "inf_armor": 2,
+     "cav_atk": 2
+    }
+   },
+   "saltreach": {
+    "inherit": "nordvik",
+    "biome": "forest",
+    "grid": [
+     0,
+     2
+    ],
+    "color": "#202a2a",
+    "color2": "#c0a040",
+    "trim": "#808878",
+    "skin": "#e0c0a0",
+    "w": [
+     "spear",
+     "axe",
+     "bow",
+     "spear",
+     "axe"
+    ],
+    "mods": {
+     "inf_atk": 4,
+     "speed": 8,
+     "cav_hp": -8
+    }
+   },
+   "ostrane": {
+    "inherit": "serab",
+    "biome": "desert",
+    "grid": [
+     2,
+     2
+    ],
+    "color": "#c06a1a",
+    "color2": "#f0e0b0",
+    "trim": "#e0a030",
+    "mods": {
+     "cav_speed": 15,
+     "arch_dmg": 1
+    }
+   }
+  },
+  "places": {
+   "varrow": [
+    "Wintermere",
+    "Grayhold",
+    "Frostgate",
+    "Pinewatch",
+    "Icebrook",
+    "Coldwater",
+    "Whitefen"
+   ],
+   "aurel": [
+    "Goldcliff",
+    "Lionsrest",
+    "Sunhold",
+    "Ambermead",
+    "Harvest Hill",
+    "Brightvale",
+    "Coinford"
+   ],
+   "calder": [
+    "Riverkeep",
+    "Ford's End",
+    "Bridgewater",
+    "Reedmarsh",
+    "Willowbend",
+    "Eelpool",
+    "Mudford"
+   ],
+   "crown": [
+    "Aldmere",
+    "Crown Keep",
+    "Regent's Rock",
+    "Tollbridge",
+    "Kingsfield",
+    "Mercy",
+    "Ashford"
+   ],
+   "saltreach": [
+    "Saltreach",
+    "Grey Harbor",
+    "Wrecktooth",
+    "Gullcrag",
+    "Driftwood",
+    "Brinefold",
+    "Seal Rock"
+   ],
+   "ostrane": [
+    "Sunmantle",
+    "Redstone",
+    "Dune Keep",
+    "Oasis",
+    "Palmstead",
+    "Sandwell",
+    "Saffron"
+   ]
+  },
+  "lord_names": {
+   "varrow": [
+    "Lord Edmar Varrow",
+    "Lady Brienna Varrow",
+    "Sir Corwin Hale",
+    "Halric Snowe",
+    "Lady Maren Frost",
+    "Sir Torvald Grey"
+   ],
+   "aurel": [
+    "Lord Lucan Aurel",
+    "Lady Celestine Aurel",
+    "Sir Gerard Lyle",
+    "Lady Joanne Marsh",
+    "Sir Damon Vale",
+    "Lord Kester Aurel"
+   ],
+   "calder": [
+    "Lord Hadrian Calder",
+    "Lady Catrin Calder",
+    "Sir Bryce Fenn",
+    "Edwyn Calder",
+    "Lady Lysette Moor",
+    "Sir Walden Reed"
+   ],
+   "crown": [
+    "Regent Orvin Mallory",
+    "Lady Margit Stone",
+    "Sir Barrett Dunn",
+    "Steward Pell",
+    "Lady Odile Crane",
+    "Sir Aric Thorne"
+   ],
+   "saltreach": [
+    "Lord Bram Dravenmoor",
+    "Asa Dravenmoor",
+    "Vick Saltblood",
+    "Eskel Grey",
+    "Ralf Wrack",
+    "Dagna Cleft"
+   ],
+   "ostrane": [
+    "Prince Darian Ostrane",
+    "Lady Ariel Ostrane",
+    "Sir Ozan Qadir",
+    "Lady Nima Sahr",
+    "Sir Arvo Dune",
+    "Lady Tamsin Sol"
+   ]
+  },
+  "soldier_names": {
+   "varrow": [
+    "Aldo",
+    "Bryn",
+    "Cole",
+    "Dag",
+    "Edgar",
+    "Finn",
+    "Gage",
+    "Hal",
+    "Joss",
+    "Rory",
+    "Rolf",
+    "Wyck"
+   ],
+   "aurel": [
+    "Adam",
+    "Bertil",
+    "Carey",
+    "Dick",
+    "Ellis",
+    "Flem",
+    "Garth",
+    "Harlan",
+    "Jory",
+    "Lew",
+    "Merle",
+    "Tobin"
+   ],
+   "calder": [
+    "Ash",
+    "Benn",
+    "Clem",
+    "Dob",
+    "Emmet",
+    "Fen",
+    "Gil",
+    "Hob",
+    "Kit",
+    "Mudge",
+    "Pate",
+    "Wat"
+   ],
+   "crown": [
+    "Allard",
+    "Bennet",
+    "Cyril",
+    "Denys",
+    "Eustace",
+    "Falk",
+    "Gyles",
+    "Hugo",
+    "Lothar",
+    "Mace",
+    "Osmund",
+    "Piers"
+   ],
+   "saltreach": [
+    "Aric",
+    "Brann",
+    "Dag",
+    "Gorm",
+    "Harl",
+    "Krag",
+    "Morgan",
+    "Ralf",
+    "Torvik",
+    "Ulli",
+    "Varn",
+    "Wex"
+   ],
+   "ostrane": [
+    "Amir",
+    "Basil",
+    "Cyrus",
+    "Daro",
+    "Elias",
+    "Farid",
+    "Hakan",
+    "Kerem",
+    "Malik",
+    "Nadir",
+    "Rami",
+    "Zafer"
+   ],
+   "bandit": [
+    "Crow",
+    "Rat",
+    "Snag",
+    "Pike",
+    "Burr",
+    "Mudd"
+   ]
+  },
+  "items": {
+   "w_oathblade": {
+    "inherit": "w_bastard",
+    "price": 2400,
+    "q": 4,
+    "atk": 13,
+    "crit": 7
+   },
+   "a_househarness": {
+    "inherit": "a_plate",
+    "price": 2800,
+    "q": 4,
+    "armor": 12,
+    "hp": 20,
+    "cape": true
+   },
+   "h_frosthelm": {
+    "inherit": "h_great",
+    "price": 1100,
+    "q": 3,
+    "armor": 6,
+    "hp": 8
+   },
+   "s_housekite": {
+    "inherit": "s_heater",
+    "price": 900,
+    "q": 3
+   },
+   "t_hollowseal": {
+    "inherit": "t_amulet",
+    "price": 2000,
+    "q": 4,
+    "armor": 2,
+    "hp": 20
+   }
+  },
+  "fief_buildings": {
+   "keep": {
+    "cost": 1200,
+    "days": 12,
+    "types": [
+     "castle",
+     "city"
+    ]
+   }
+  },
+  "troops": {
+   "saltreach_inf2": {
+    "atk": 15,
+    "armor": 3
+   },
+   "aurel_cav2": {
+    "hp": 100,
+    "cost": 220,
+    "wage": 8
+   },
+   "crown_inf2": {
+    "armor": 8
+   }
+  },
+  "quests": {
+   "ht1": {
+    "title": "SQ_HT1",
+    "text": "SQ_HT1_T",
+    "goal": "none",
+    "day": 1
+   },
+   "ht2": {
+    "title": "SQ_HT2",
+    "text": "SQ_HT2_T",
+    "done": "SQ_HT2_D",
+    "after": [
+     "ht1"
+    ],
+    "goal": "visit",
+    "place": "Aldmere",
+    "reward": {
+     "gold": 150,
+     "xp": 50
+    }
+   },
+   "ht3": {
+    "title": "SQ_HT3",
+    "text": "SQ_HT3_T",
+    "done": "SQ_HT3_D",
+    "after": [
+     "ht2"
+    ],
+    "goal": "deliver",
+    "good": "grain",
+    "n": 15,
+    "place": "Riverkeep",
+    "days": 30,
+    "reward": {
+     "gold": 300,
+     "troops": {
+      "calder_inf2": 3
+     }
+    }
+   },
+   "ht4": {
+    "title": "SQ_HT4",
+    "text": "SQ_HT4_T",
+    "done": "SQ_HT4_D",
+    "after": [
+     "ht3"
+    ],
+    "goal": "win",
+    "kind": "lord",
+    "n": 3,
+    "reward": {
+     "renown": 25,
+     "item": "w_oathblade"
+    }
+   },
+   "ht5": {
+    "title": "SQ_HT5",
+    "text": "SQ_HT5_T",
+    "done": "SQ_HT5_D",
+    "after": [
+     "ht4"
+    ],
+    "goal": "gold",
+    "n": 2500,
+    "place": "Aldmere",
+    "reward": {
+     "item": "t_hollowseal",
+     "renown": 50
+    }
+   },
+   "ht6": {
+    "title": "SQ_HT6",
+    "text": "SQ_HT6_T",
+    "done": "SQ_HT6_D",
+    "after": [
+     "ht5"
+    ],
+    "goal": "renown",
+    "n": 200,
+    "reward": {
+     "gold": 5000
+    }
+   }
+  }
+ },
+ "strings": {
+  "CULT_VARROW": {
+   "en": "Varrow",
+   "tr": "Varrow"
+  },
+  "KING_VARROW": {
+   "en": "House Varrow",
+   "tr": "Varrow Hanedanı"
+  },
+  "CULT_VARROW_DESC": {
+   "en": "Grim lords of the frozen north. Their oaths are iron and their winters are long.",
+   "tr": "Donmuş kuzeyin sert lordları. Yeminleri demir, kışları uzundur."
+  },
+  "T_VARROW_INF1": {
+   "en": "Frost Levy",
+   "tr": "Ayaz Eri"
+  },
+  "T_VARROW_INF2": {
+   "en": "Oathsworn",
+   "tr": "Yeminli"
+  },
+  "T_VARROW_ARCH1": {
+   "en": "Pine Archer",
+   "tr": "Çam Okçusu"
+  },
+  "T_VARROW_ARCH2": {
+   "en": "Northern Longbow",
+   "tr": "Kuzey Uzun Yaycısı"
+  },
+  "T_VARROW_CAV1": {
+   "en": "Border Rider",
+   "tr": "Sınır Atlısı"
+  },
+  "T_VARROW_CAV2": {
+   "en": "Varrow Banner Knight",
+   "tr": "Varrow Sancak Şövalyesi"
+  },
+  "CULT_AUREL": {
+   "en": "Aurel",
+   "tr": "Aurel"
+  },
+  "KING_AUREL": {
+   "en": "House Aurel",
+   "tr": "Aurel Hanedanı"
+  },
+  "CULT_AUREL_DESC": {
+   "en": "The richest house of the west. Gold buys them the heaviest knights in the land.",
+   "tr": "Batının en zengin hanedanı. Altınları onlara ülkenin en ağır şövalyelerini alır."
+  },
+  "T_AUREL_INF1": {
+   "en": "Gold Levy",
+   "tr": "Altın Erleri"
+  },
+  "T_AUREL_INF2": {
+   "en": "Sunguard",
+   "tr": "Güneş Muhafızı"
+  },
+  "T_AUREL_ARCH1": {
+   "en": "Hired Bow",
+   "tr": "Ücretli Okçu"
+  },
+  "T_AUREL_ARCH2": {
+   "en": "Aurel Crossbow",
+   "tr": "Aurel Arbaletçisi"
+  },
+  "T_AUREL_CAV1": {
+   "en": "Squire of the Sun",
+   "tr": "Güneş Silahtarı"
+  },
+  "T_AUREL_CAV2": {
+   "en": "Gilded Knight",
+   "tr": "Yaldızlı Şövalye"
+  },
+  "CULT_CALDER": {
+   "en": "Calder",
+   "tr": "Calder"
+  },
+  "KING_CALDER": {
+   "en": "House Calder",
+   "tr": "Calder Hanedanı"
+  },
+  "CULT_CALDER_DESC": {
+   "en": "Lords of the river crossings. Proud, quarrelsome and deadly with the crossbow.",
+   "tr": "Nehir geçitlerinin lordları. Gururlu, kavgacı ve arbaletle ölümcül."
+  },
+  "T_CALDER_INF1": {
+   "en": "River Levy",
+   "tr": "Nehir Erleri"
+  },
+  "T_CALDER_INF2": {
+   "en": "Ford Warden",
+   "tr": "Geçit Bekçisi"
+  },
+  "T_CALDER_ARCH1": {
+   "en": "Marsh Crossbow",
+   "tr": "Bataklık Arbaletçisi"
+  },
+  "T_CALDER_ARCH2": {
+   "en": "Calder Arbalester",
+   "tr": "Calder Arbaletçisi"
+  },
+  "T_CALDER_CAV1": {
+   "en": "River Rider",
+   "tr": "Nehir Atlısı"
+  },
+  "T_CALDER_CAV2": {
+   "en": "Knight of the Fords",
+   "tr": "Geçit Şövalyesi"
+  },
+  "CULT_CROWN": {
+   "en": "Crownlands",
+   "tr": "Taç Toprakları"
+  },
+  "KING_CROWN": {
+   "en": "The Crownlands",
+   "tr": "Taç Toprakları"
+  },
+  "CULT_CROWN_DESC": {
+   "en": "The old royal domain around the Hollow Throne, now held by the dead king's regents.",
+   "tr": "Boş Taht'ın çevresindeki eski kraliyet toprakları; şimdi ölen kralın naiplerinin elinde."
+  },
+  "T_CROWN_INF1": {
+   "en": "City Watch",
+   "tr": "Şehir Muhafızı"
+  },
+  "T_CROWN_INF2": {
+   "en": "Throne Guard",
+   "tr": "Taht Muhafızı"
+  },
+  "T_CROWN_ARCH1": {
+   "en": "Gate Archer",
+   "tr": "Kapı Okçusu"
+  },
+  "T_CROWN_ARCH2": {
+   "en": "Royal Crossbow",
+   "tr": "Kraliyet Arbaletçisi"
+  },
+  "T_CROWN_CAV1": {
+   "en": "Royal Courier",
+   "tr": "Kraliyet Ulağı"
+  },
+  "T_CROWN_CAV2": {
+   "en": "Regent's Knight",
+   "tr": "Naip Şövalyesi"
+  },
+  "CULT_SALTREACH": {
+   "en": "Saltreach",
+   "tr": "Tuzkıyı"
+  },
+  "KING_SALTREACH": {
+   "en": "House Dravenmoor of Saltreach",
+   "tr": "Tuzkıyı Dravenmoor Hanedanı"
+  },
+  "CULT_SALTREACH_DESC": {
+   "en": "Reavers of the grey coast who pay only in iron. Fast, savage and without mercy.",
+   "tr": "Gri kıyının yağmacıları; yalnızca demirle öderler. Hızlı, yabani ve acımasız."
+  },
+  "T_SALTREACH_INF1": {
+   "en": "Thrall",
+   "tr": "Kul"
+  },
+  "T_SALTREACH_INF2": {
+   "en": "Saltblooded Reaver",
+   "tr": "Tuzkanlı Yağmacı"
+  },
+  "T_SALTREACH_ARCH1": {
+   "en": "Shore Archer",
+   "tr": "Kıyı Okçusu"
+  },
+  "T_SALTREACH_ARCH2": {
+   "en": "Reaver Bowman",
+   "tr": "Yağmacı Okçu"
+  },
+  "T_SALTREACH_CAV1": {
+   "en": "Shore Rider",
+   "tr": "Kıyı Atlısı"
+  },
+  "T_SALTREACH_CAV2": {
+   "en": "Iron Captain",
+   "tr": "Demir Kaptan"
+  },
+  "CULT_OSTRANE": {
+   "en": "Ostrane",
+   "tr": "Ostrane"
+  },
+  "KING_OSTRANE": {
+   "en": "House Ostrane",
+   "tr": "Ostrane Hanedanı"
+  },
+  "CULT_OSTRANE_DESC": {
+   "en": "Sun-scorched princes of the south. Swift riders, patient schemers.",
+   "tr": "Güneyin güneşte kavrulmuş prensleri. Hızlı atlılar, sabırlı entrikacılar."
+  },
+  "T_OSTRANE_INF1": {
+   "en": "Sand Spear",
+   "tr": "Kum Mızrakçısı"
+  },
+  "T_OSTRANE_INF2": {
+   "en": "Sunblade",
+   "tr": "Güneş Kılıcı"
+  },
+  "T_OSTRANE_ARCH1": {
+   "en": "Dune Archer",
+   "tr": "Kumul Okçusu"
+  },
+  "T_OSTRANE_ARCH2": {
+   "en": "Sun Archer",
+   "tr": "Güneş Okçusu"
+  },
+  "T_OSTRANE_CAV1": {
+   "en": "Desert Rider",
+   "tr": "Çöl Atlısı"
+  },
+  "T_OSTRANE_CAV2": {
+   "en": "Sun Lancer",
+   "tr": "Güneş Mızrakçısı"
+  },
+  "IT_W_OATHBLADE": {
+   "en": "Oathblade",
+   "tr": "Yemin Kılıcı"
+  },
+  "IT_A_HOUSEHARNESS": {
+   "en": "Lord's Harness",
+   "tr": "Lord Zırhı"
+  },
+  "IT_H_FROSTHELM": {
+   "en": "Frosthelm",
+   "tr": "Ayaz Miğferi"
+  },
+  "IT_S_HOUSEKITE": {
+   "en": "Painted House Shield",
+   "tr": "Boyalı Hanedan Kalkanı"
+  },
+  "IT_T_HOLLOWSEAL": {
+   "en": "Seal of the Hollow Throne",
+   "tr": "Boş Taht Mührü"
+  },
+  "BLDG_KEEP": {
+   "en": "Stone keep",
+   "tr": "Taş burç"
+  },
+  "BLDG_D_KEEP": {
+   "en": "A tall stone keep: the last refuge when the walls fall.",
+   "tr": "Yüksek bir taş burç: surlar düşünce son sığınak."
+  },
+  "SQ_HT1": {
+   "en": "The King Is Dead",
+   "tr": "Kral Öldü"
+  },
+  "SQ_HT1_T": {
+   "en": "King Aldebran is dead and left no heir. Six great houses eye the Hollow Throne, and the realm holds its breath.",
+   "tr": "Kral Aldebran öldü ve varis bırakmadı. Altı büyük hanedan Boş Taht'a göz dikti; ülke nefesini tutmuş bekliyor."
+  },
+  "SQ_HT1_D": {
+   "en": "",
+   "tr": ""
+  },
+  "SQ_HT2": {
+   "en": "Ravens to Aldmere",
+   "tr": "Aldmere'e Haber"
+  },
+  "SQ_HT2_T": {
+   "en": "Regent Orvin summons every sword for hire to Aldmere. Go and hear what he offers.",
+   "tr": "Naip Orvin kiralık her kılıcı Aldmere'e çağırıyor. Git ve ne önerdiğini dinle."
+  },
+  "SQ_HT2_D": {
+   "en": "Orvin pays well, and asks for more. 'The houses will bleed each other. Make sure we are not the ones bleeding.'",
+   "tr": "Orvin iyi ödüyor ve daha fazlasını istiyor: 'Hanedanlar birbirini kanatacak. Kanayan biz olmayalım.'"
+  },
+  "SQ_HT3": {
+   "en": "Bread and Blades",
+   "tr": "Ekmek ve Kılıç"
+  },
+  "SQ_HT3_T": {
+   "en": "The river lands starve after the burnings. Bring 15 grain to Riverkeep and House Calder will remember it.",
+   "tr": "Yangınlardan sonra nehir toprakları aç. Riverkeep'e 15 tahıl götür, Calder Hanedanı bunu unutmaz."
+  },
+  "SQ_HT3_D": {
+   "en": "Lord Hadrian sends men-at-arms to march with you.",
+   "tr": "Lord Hadrian seninle yürümesi için zırhlı askerler gönderiyor."
+  },
+  "SQ_HT4": {
+   "en": "Steel Speaks",
+   "tr": "Çelik Konuşur"
+  },
+  "SQ_HT4_T": {
+   "en": "Words are done. Beat three lords in the field and the houses will take you seriously.",
+   "tr": "Söz bitti. Sahada üç lordu yen ki hanedanlar seni ciddiye alsın."
+  },
+  "SQ_HT4_D": {
+   "en": "Your name is spoken in every hall, with fear or with hope.",
+   "tr": "Adın her salonda anılıyor, kimi korkuyla kimi umutla."
+  },
+  "SQ_HT5": {
+   "en": "The Price of a Crown",
+   "tr": "Bir Tacın Bedeli"
+  },
+  "SQ_HT5_T": {
+   "en": "The regents will seal a claim for 2500 gold, paid in Aldmere. Steel won the battles; gold wins the council.",
+   "tr": "Naipler 2500 altına bir hak iddiasını mühürleyecek; ödeme Aldmere'de. Savaşları çelik kazandı, meclisi altın kazanır."
+  },
+  "SQ_HT5_D": {
+   "en": "The Seal of the Hollow Throne is yours. Every house now has a reason to hate you.",
+   "tr": "Boş Taht Mührü artık senin. Her hanedanın artık senden nefret etmek için bir sebebi var."
+  },
+  "SQ_HT6": {
+   "en": "A Throne of Ash",
+   "tr": "Külden Bir Taht"
+  },
+  "SQ_HT6_T": {
+   "en": "Reach 200 renown and the great houses will have to bend the knee, or burn.",
+   "tr": "200 üne ulaş; büyük hanedanlar ya diz çökecek ya yanacak."
+  },
+  "SQ_HT6_D": {
+   "en": "The bells of Aldmere ring for you. The Hollow Throne is hollow no longer.",
+   "tr": "Aldmere'in çanları senin için çalıyor. Boş Taht artık boş değil."
+  }
+ }
+}
