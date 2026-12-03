@@ -1,7 +1,7 @@
 {
  "id": "seven_kingdoms",
  "format": 1,
- "version": "1.1",
+ "version": "1.2",
  "author": "albayemre-maker",
  "name": {
   "en": "Seven Kingdoms",
@@ -12,7 +12,65 @@
   "tr": "Throneborn için Buz ve Ateşin Şarkısı dönüşümü: 12 krallık, 84 yerleşim, 72 lord, Valyrian çeliği, hanedan kalkanları, ticaret malları, tımar yapıları ve dokuz adımlı Beş Kral Savaşı hikâyesi. Hayran yapımı ve resmî değildir; tüm isimler hak sahiplerine aittir."
  },
  "world": {
-  "seed": 298
+  "seed": 298,
+  "sea": {
+   "ports": [
+    "King's Landing",
+    "Dragonstone",
+    "Gulltown",
+    "Lannisport",
+    "Pyke",
+    "Lordsport",
+    "Seagard",
+    "Oldtown",
+    "Sunspear",
+    "Storm's End",
+    "Griffin's Roost",
+    "Eastwatch-by-the-Sea",
+    "Meereen",
+    "Astapor",
+    "Yunkai",
+    "Volantis",
+    "Pentos",
+    "New Ghis"
+   ],
+   "auto_ports": false,
+   "pirates": 10,
+   "lanes": [
+    [
+     "King's Landing",
+     "Pentos"
+    ],
+    [
+     "Gulltown",
+     "Pentos"
+    ],
+    [
+     "Dragonstone",
+     "Volantis"
+    ],
+    [
+     "Sunspear",
+     "Volantis"
+    ],
+    [
+     "Storm's End",
+     "Astapor"
+    ],
+    [
+     "Oldtown",
+     "Lannisport"
+    ],
+    [
+     "Pyke",
+     "Lannisport"
+    ],
+    [
+     "Eastwatch-by-the-Sea",
+     "Gulltown"
+    ]
+   ]
+  }
  },
  "replace": [
   "cultures",

@@ -31,6 +31,7 @@ and [`mods/ashen_crowns.json`](mods/ashen_crowns.json) (grim feudal). Copy one a
 | `id` | Lower-case letters, digits and `_`. Must be unique; installing a mod with the same id replaces it. |
 | `name`, `description` | Plain text or `{"en": ..., "tr": ...}`. |
 | `world.seed` | Optional. Every new game uses this map shape instead of a random one. |
+| `world.sea` | Optional. Harbours, sea lanes and pirates, see [The sea](#the-sea). |
 | `replace` | Tables emptied before your rows are added (a total conversion). Leave a table out to add to or change the base game's rows instead. |
 | `tables` | Table name → rows by id. See below. |
 | `strings` | Every text the game shows for your new ids (realm names, troop names, item names, quest texts). |
@@ -63,9 +64,43 @@ and [`mods/ashen_crowns.json`](mods/ashen_crowns.json) (grim feudal). Copy one a
 | `lord_gear` | | Lords' gear by quality step. |
 | `skills` | skill id | Hero skill tree. |
 | `quests` | step id | Story quests, see below. |
+| `ships` | ship id | Ships sold in harbours: `price`, `speed`, `cap`, `comfort`. See [The sea](#the-sea). |
 
 Texts a new realm needs: `CULT_<ID>`, `CULT_<ID>_DESC`, `KING_<ID>` and the six troop names
 `T_<ID>_INF1`, `T_<ID>_INF2`, `T_<ID>_ARCH1`, `T_<ID>_ARCH2`, `T_<ID>_CAV1`, `T_<ID>_CAV2`.
+
+## The sea
+
+Realms that do not touch on the map (an island, another continent) are reached by ship. Players buy a
+ship in a harbour, and when they tap a place they cannot walk to, the ship comes to the nearest coast
+and carries them over. Ships sail over any open water; harbours, lanes and pirates can be set in `world`:
+
+```json
+"world": {
+  "seed": 298,
+  "sea": {
+    "ports": ["King's Landing", "Pentos", "Volantis"],
+    "auto_ports": false,
+    "pirates": 10,
+    "lanes": [["King's Landing", "Pentos"], ["Sunspear", "Volantis"]]
+  }
+}
+```
+
+| Field | Meaning |
+| --- | --- |
+| `ports` | Settlement names (or ids) that have a harbour, villages too. The harbour's dock is put on the nearest sea, even a few hundred paces away. |
+| `auto_ports` | `true` (default): every coastal city and castle also gets a harbour. `false`: only the `ports` list. |
+| `pirates` | How many pirate crews roam the seas (default 8). They only attack parties at sea. |
+| `lanes` | Pairs of harbours. The ship route between them is drawn on the map as a sea lane, and pirates like to lurk along it. |
+
+The ships for sale are the `ships` table: `price`, map `speed`, `cap` (men aboard, hero included) and
+`comfort` (multiplies the morale lost at sea; lower is better). Names `SHIP_<ID>`, descriptions `SHIP_D_<ID>`.
+
+```json
+"tables": {"ships": {"dromon": {"inherit": "carrack", "price": 5200, "speed": 9.5, "cap": 180}}},
+"strings": {"SHIP_DROMON": {"en": "Dromon", "tr": "Dromon"}, "SHIP_D_DROMON": {"en": "A war galley.", "tr": "Bir savaş kadırgası."}}
+```
 
 ## Story quests
 
