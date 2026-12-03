@@ -57,6 +57,26 @@
     "tr": "Mod rehberinin örnek modu: beş krallık, kehribar ticareti, taş burç ve bütün görev hedeflerini kullanan beş adımlı bir hikâye."
    },
    "url": "https://raw.githubusercontent.com/albayemre-maker/throneborn-mods/main/mods/sis_diyari.zip"
+  },
+  {
+   "id": "seven_kingdoms",
+   "name": {
+    "en": "Seven Kingdoms",
+    "tr": "Yedi Krallık"
+   },
+   "author": "albayemre-maker",
+   "version": "1.0",
+   "tags": [
+    "fan",
+    "total conversion",
+    "westeros",
+    "story"
+   ],
+   "description": {
+    "en": "Fan-made total conversion of Westeros during the War of the Five Kings: 12 realms, 84 settlements, 72 lords, Valyrian steel, house shields and a nine-step storyline. Unofficial; all names belong to their rights holders.",
+    "tr": "Beş Kral Savaşı sırasında Westeros'un hayran yapımı dönüşümü: 12 krallık, 84 yerleşim, 72 lord, Valyrian çeliği, hanedan kalkanları ve dokuz adımlı hikâye. Resmî değildir; tüm isimler hak sahiplerine aittir."
+   },
+   "url": "https://raw.githubusercontent.com/albayemre-maker/throneborn-mods/main/mods/seven_kingdoms.json"
   }
  ]
 }

@@ -13,6 +13,7 @@ The game itself is not in this repository.
 - **Boş şablon / blank template:** [`template/benim_modum.zip`](template/benim_modum.zip)
 - **Örnek mod / example:** [`mods/sis_diyari.zip`](mods/sis_diyari.zip) (*Sis Diyarı*: five realms, amber trade, a stone keep and a storyline that uses every quest goal)
 - More examples: [`mods/elderwood.json`](mods/elderwood.json), [`mods/ashen_crowns.json`](mods/ashen_crowns.json)
+- Fan port: [`mods/seven_kingdoms.json`](mods/seven_kingdoms.json) (*Seven Kingdoms*: an unofficial *A Song of Ice and Fire* total conversion with 12 realms, 84 settlements, 72 lords, Valyrian steel and a nine-step storyline)
 
 ## Mod yüklemek / Installing a mod
 
