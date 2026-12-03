@@ -185,6 +185,39 @@ Oyun eşyaları: `w_short w_hatchet w_spear w_mace w_long w_sabre w_axe w_falchi
 
 Tımar yapılarında sadece `mill`, `barracks` ve `walls` özel bir etki yapar. Yeni bir yapı inşa edilir ve görünür ama ek etkisi olmaz. Yeni yetenek eklemek de etkisiz kalır.
 
+## Deniz: limanlar, gemiler, korsanlar (oyun 2.5+)
+
+Haritada birbirine değmeyen krallıklara (ada, başka kıta) gemiyle gidilir. Oyuncu limandan gemi alır;
+yürüyerek gidemeyeceği bir yere dokununca gemisi en yakın kıyıya gelir, onu karşıya taşır. Gemiler her açık
+suda yol alır. Limanları, deniz yollarını ve korsan sayısını `world` içindeki `sea` ile ayarlarsın:
+
+```json
+"world": {
+  "seed": 298,
+  "sea": {
+    "ports": ["King's Landing", "Pentos", "Volantis"],
+    "auto_ports": false,
+    "pirates": 10,
+    "lanes": [["King's Landing", "Pentos"], ["Sunspear", "Volantis"]]
+  }
+}
+```
+
+| Alan | Anlamı |
+| --- | --- |
+| `ports` | Limanı olan yerleşimlerin adları (köy de olabilir). İskele en yakın denize, gerekirse birkaç yüz adım öteye konur. |
+| `auto_ports` | `true` (varsayılan): kıyıdaki her şehir ve kale de liman olur. `false`: yalnızca `ports` listesi. |
+| `pirates` | Denizlerde dolaşan korsan gemisi sayısı (varsayılan 8). Sadece denizdeki oyuncuya saldırırlar. |
+| `lanes` | Liman çiftleri. Aralarındaki gemi yolu haritada deniz yolu olarak çizilir, korsanlar bu yollarda pusu kurar. |
+
+Satılan gemiler `ships` tablosundadır: `price` (fiyat), `speed` (hız), `cap` (kahraman dahil kaç kişi taşır),
+`comfort` (denizde moral kaybını çarpar, düşük olan iyidir). Ad `SHIP_<ID>`, açıklama `SHIP_D_<ID>`.
+
+```json
+"tables": {"ships": {"dromon": {"inherit": "carrack", "price": 5200, "speed": 9.5, "cap": 180}}},
+"strings": {"SHIP_DROMON": {"en": "Dromon", "tr": "Dromon"}, "SHIP_D_DROMON": {"en": "A war galley.", "tr": "Bir savaş kadırgası."}}
+```
+
 ## Hikâye görevleri (`quests`)
 
 Her satır bir adımdır. `after` ile adımlar zincir olur. Bir adım koşulları sağlandığı ilk gün kendiliğinden başlar, `text` yazısını haber kartı olarak gösterir; bitince `done` yazısı çıkar ve ödül verilir.

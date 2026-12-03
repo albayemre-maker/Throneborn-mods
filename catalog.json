@@ -65,7 +65,7 @@
     "tr": "Yedi Krallık"
    },
    "author": "albayemre-maker",
-   "version": "1.1",
+   "version": "1.2",
    "tags": [
     "fan",
     "total conversion",
@@ -73,8 +73,8 @@
     "story"
    ],
    "description": {
-    "en": "Fan-made total conversion of Westeros during the War of the Five Kings: 12 realms, 84 settlements, 72 lords, Valyrian steel, house shields and a nine-step storyline. Unofficial; all names belong to their rights holders.",
-    "tr": "Beş Kral Savaşı sırasında Westeros'un hayran yapımı dönüşümü: 12 krallık, 84 yerleşim, 72 lord, Valyrian çeliği, hanedan kalkanları ve dokuz adımlı hikâye. Resmî değildir; tüm isimler hak sahiplerine aittir."
+    "en": "Fan-made total conversion of Westeros during the War of the Five Kings: 12 realms, 84 settlements, 72 lords, Valyrian steel, house shields, harbours on both sides of the Narrow Sea (ships to Essos, needs game 2.5) and a nine-step storyline. Unofficial; all names belong to their rights holders.",
+    "tr": "Beş Kral Savaşı sırasında Westeros'un hayran yapımı dönüşümü: 12 krallık, 84 yerleşim, 72 lord, Valyrian çeliği, hanedan kalkanları, Dar Deniz'in iki yakasında limanlar (Essos'a gemiyle, oyun 2.5 gerekir) ve dokuz adımlı hikâye. Resmî değildir; tüm isimler hak sahiplerine aittir."
    },
    "url": "https://raw.githubusercontent.com/albayemre-maker/throneborn-mods/main/mods/seven_kingdoms.json"
   }

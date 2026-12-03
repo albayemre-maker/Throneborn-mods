@@ -12,7 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 TABLES = {"items", "goods", "cultures", "troop_slots", "troops", "bandit_troops", "bandit_look", "places",
           "lord_names", "soldier_names", "biome_goods", "buildings", "fief_buildings", "lord_gear", "skills",
-          "workshops", "quests"}
+          "workshops", "quests", "ships"}
 GOALS = {"visit", "deliver", "win", "gold", "level", "renown", "talk", "defeat", "none"}
 RAW = "https://raw.githubusercontent.com/albayemre-maker/throneborn-mods/main/"
 errors = []
