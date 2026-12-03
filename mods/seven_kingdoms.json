@@ -1,0 +1,2383 @@
+{
+ "id": "seven_kingdoms",
+ "format": 1,
+ "version": "1.0",
+ "author": "albayemre-maker",
+ "name": {
+  "en": "Seven Kingdoms",
+  "tr": "Yedi Krallık"
+ },
+ "description": {
+  "en": "A Song of Ice and Fire total conversion for Throneborn: 12 realms, 84 settlements, 72 lords, Valyrian steel, house shields, trade goods, fief buildings and a nine-step War of the Five Kings storyline. Fan-made and unofficial; all names belong to their rights holders.",
+  "tr": "Throneborn için Buz ve Ateşin Şarkısı dönüşümü: 12 krallık, 84 yerleşim, 72 lord, Valyrian çeliği, hanedan kalkanları, ticaret malları, tımar yapıları ve dokuz adımlı Beş Kral Savaşı hikâyesi. Hayran yapımı ve resmî değildir; tüm isimler hak sahiplerine aittir."
+ },
+ "world": {
+  "seed": 298
+ },
+ "replace": [
+  "cultures",
+  "places",
+  "lord_names",
+  "soldier_names"
+ ],
+ "tables": {
+  "cultures": {
+   "free_folk": {
+    "inherit": "nordvik",
+    "biome": "snow",
+    "grid": [
+     0,
+     0
+    ],
+    "color": "#d8e4ea",
+    "color2": "#6a7a86",
+    "trim": "#2a3a46",
+    "skin": "#e8c8b0",
+    "beards": [
+     "#c8b090",
+     "#8a6a4a",
+     "#e0d8c8"
+    ],
+    "helm": [
+     "fur",
+     "furspike",
+     "hood"
+    ],
+    "w": [
+     "spear",
+     "axe",
+     "bow",
+     "spear",
+     "axe"
+    ],
+    "armor2": "cloth",
+    "shield": "round",
+    "cav2": "cav",
+    "deco": [
+     "furcollar",
+     "braids",
+     "barearms"
+    ],
+    "mods": {
+     "inf_hp": 8,
+     "inf_atk": 3,
+     "inf_armor": -2,
+     "arch_dmg": 1,
+     "cav_hp": -10,
+     "speed": 6
+    }
+   },
+   "nights_watch": {
+    "inherit": "nordvik",
+    "biome": "snow",
+    "grid": [
+     1,
+     0
+    ],
+    "color": "#1a1a1a",
+    "color2": "#c8c8c8",
+    "trim": "#6a6a6a",
+    "helm": [
+     "hood",
+     "kettle",
+     "greathelm"
+    ],
+    "w": [
+     "sword",
+     "spear",
+     "crossbow",
+     "spear",
+     "sword"
+    ],
+    "armor2": "mail",
+    "shield": "tower",
+    "cav2": "cav",
+    "deco": [
+     "longcoat",
+     "furcollar"
+    ],
+    "mods": {
+     "inf_hp": 12,
+     "inf_armor": 2,
+     "arch_dmg": 2,
+     "cav_hp": -6,
+     "speed": 2
+    }
+   },
+   "north": {
+    "inherit": "nordvik",
+    "biome": "snow",
+    "grid": [
+     1,
+     1
+    ],
+    "color": "#6a7280",
+    "color2": "#e8ecf0",
+    "trim": "#3a4a5a",
+    "beards": [
+     "#8a6a4a",
+     "#c8b090",
+     "#e0d8c8"
+    ],
+    "helm": [
+     "kettle",
+     "greathelm",
+     "greathelm"
+    ],
+    "w": [
+     "sword",
+     "axe",
+     "bow",
+     "spear",
+     "lance"
+    ],
+    "armor2": "mail",
+    "shield": "kite",
+    "cav2": "cav",
+    "deco": [
+     "furcollar",
+     "longcoat",
+     "tabard"
+    ],
+    "mods": {
+     "inf_hp": 10,
+     "inf_armor": 1,
+     "cav_hp": 6,
+     "speed": 2
+    }
+   },
+   "iron_islands": {
+    "inherit": "brannoch",
+    "biome": "forest",
+    "grid": [
+     0,
+     1
+    ],
+    "color": "#2a3438",
+    "color2": "#c0a040",
+    "trim": "#10181a",
+    "beards": [
+     "#3a2a1a",
+     "#6a4a2a",
+     "#a08060"
+    ],
+    "helm": [
+     "cap",
+     "kettle",
+     "greathelm"
+    ],
+    "w": [
+     "axe",
+     "axe",
+     "bow",
+     "axe",
+     "axe"
+    ],
+    "armor2": "mail",
+    "shield": "round",
+    "cav2": "cav",
+    "deco": [
+     "braids",
+     "barearms",
+     "backflag"
+    ],
+    "mods": {
+     "inf_atk": 4,
+     "inf_hp": 4,
+     "cav_hp": -12,
+     "speed": 8
+    }
+   },
+   "riverlands": {
+    "inherit": "brannoch",
+    "biome": "forest",
+    "grid": [
+     0,
+     2
+    ],
+    "color": "#2a4a7a",
+    "color2": "#c03a3a",
+    "trim": "#d8c080",
+    "beards": [
+     "#8a6a4a",
+     "#c8b090",
+     "#3a2a1a"
+    ],
+    "helm": [
+     "kettle",
+     "nasal",
+     "greathelm"
+    ],
+    "w": [
+     "spear",
+     "sword",
+     "bow",
+     "spear",
+     "lance"
+    ],
+    "armor2": "mail",
+    "shield": "kite",
+    "cav2": "cav",
+    "deco": [
+     "tabard"
+    ],
+    "mods": {
+     "inf_hp": 4,
+     "arch_dmg": 3,
+     "cav_atk": 1
+    }
+   },
+   "vale": {
+    "inherit": "castavera",
+    "biome": "olive",
+    "grid": [
+     2,
+     1
+    ],
+    "color": "#2a5a9a",
+    "color2": "#f0f0f0",
+    "trim": "#c8d8e8",
+    "helm": [
+     "nasal",
+     "greathelm",
+     "gilded"
+    ],
+    "w": [
+     "spear",
+     "sword",
+     "crossbow",
+     "lance",
+     "lance"
+    ],
+    "armor2": "plate",
+    "shield": "kite",
+    "cav2": "cav",
+    "deco": [
+     "plume",
+     "tabard"
+    ],
+    "mods": {
+     "inf_armor": 2,
+     "cav_atk": 3,
+     "cav_armor": 2
+    }
+   },
+   "westerlands": {
+    "inherit": "aldren",
+    "biome": "grass",
+    "grid": [
+     1,
+     2
+    ],
+    "color": "#8a1a2a",
+    "color2": "#e0b040",
+    "trim": "#2a1a1a",
+    "helm": [
+     "nasal",
+     "greathelm",
+     "gilded"
+    ],
+    "w": [
+     "spear",
+     "sword",
+     "crossbow",
+     "lance",
+     "lance"
+    ],
+    "armor2": "plate",
+    "shield": "kite",
+    "cav2": "cav",
+    "deco": [
+     "tabard",
+     "plume"
+    ],
+    "mods": {
+     "cav_atk": 4,
+     "cav_armor": 3,
+     "cav_hp": 16,
+     "inf_armor": 1
+    }
+   },
+   "crownlands": {
+    "inherit": "aldren",
+    "biome": "grass",
+    "grid": [
+     2,
+     2
+    ],
+    "color": "#8a1a1a",
+    "color2": "#1a1a1a",
+    "trim": "#e0c060",
+    "helm": [
+     "gilded",
+     "greathelm",
+     "gilded"
+    ],
+    "w": [
+     "spear",
+     "sword",
+     "crossbow",
+     "lance",
+     "lance"
+    ],
+    "armor2": "plate",
+    "shield": "kite",
+    "cav2": "cav",
+    "deco": [
+     "tabard",
+     "backflag",
+     "plume"
+    ],
+    "mods": {
+     "inf_armor": 2,
+     "cav_atk": 2,
+     "cav_armor": 2
+    }
+   },
+   "stormlands": {
+    "inherit": "aldren",
+    "biome": "grass",
+    "grid": [
+     3,
+     2
+    ],
+    "color": "#2a2a2a",
+    "color2": "#e0c040",
+    "trim": "#6a6a6a",
+    "helm": [
+     "kettle",
+     "greathelm",
+     "greathelm"
+    ],
+    "w": [
+     "spear",
+     "axe",
+     "bow",
+     "spear",
+     "lance"
+    ],
+    "armor2": "mail",
+    "shield": "kite",
+    "cav2": "cav",
+    "deco": [
+     "tabard"
+    ],
+    "mods": {
+     "inf_hp": 8,
+     "cav_atk": 2,
+     "arch_dmg": 1
+    }
+   },
+   "reach": {
+    "inherit": "castavera",
+    "biome": "olive",
+    "grid": [
+     1,
+     3
+    ],
+    "color": "#2a6a3a",
+    "color2": "#e0c060",
+    "trim": "#f0e0a0",
+    "helm": [
+     "nasal",
+     "greathelm",
+     "gilded"
+    ],
+    "w": [
+     "spear",
+     "sword",
+     "bow",
+     "lance",
+     "lance"
+    ],
+    "armor2": "plate",
+    "shield": "kite",
+    "cav2": "cav",
+    "deco": [
+     "plume",
+     "tabard",
+     "jewelry"
+    ],
+    "mods": {
+     "cav_hp": 10,
+     "inf_hp": 6,
+     "arch_dmg": 2
+    }
+   },
+   "dorne": {
+    "inherit": "serab",
+    "biome": "desert",
+    "grid": [
+     2,
+     3
+    ],
+    "color": "#c06a1a",
+    "color2": "#8a1a1a",
+    "trim": "#f0d090",
+    "skin": "#b07850",
+    "beards": [
+     "#2a1a1a",
+     "#4a2a1a"
+    ],
+    "helm": [
+     "turban",
+     "turbhelm",
+     "gilded"
+    ],
+    "w": [
+     "spear",
+     "sword",
+     "bow",
+     "spear",
+     "lance"
+    ],
+    "armor2": "lamellar",
+    "shield": "round",
+    "cav2": "cav",
+    "deco": [
+     "veil",
+     "sash",
+     "jewelry"
+    ],
+    "mods": {
+     "cav_speed": 18,
+     "inf_atk": 2,
+     "arch_dmg": 1,
+     "inf_armor": -1
+    }
+   },
+   "meereen": {
+    "inherit": "tazrit",
+    "biome": "arid",
+    "grid": [
+     3,
+     0
+    ],
+    "color": "#7a1a1a",
+    "color2": "#d8a030",
+    "trim": "#2a1a14",
+    "skin": "#8a5a3a",
+    "beards": [
+     "#1a1414",
+     "#3a2a1a"
+    ],
+    "helm": [
+     "turban",
+     "spike",
+     "gilded"
+    ],
+    "w": [
+     "spear",
+     "sword",
+     "bow",
+     "spear",
+     "axe"
+    ],
+    "armor2": "lamellar",
+    "shield": "round",
+    "cav2": "cav",
+    "deco": [
+     "veil",
+     "jewelry",
+     "sash"
+    ],
+    "mods": {
+     "inf_atk": 3,
+     "cav_speed": 10,
+     "arch_dmg": 1
+    }
+   }
+  },
+  "places": {
+   "free_folk": [
+    "Hardhome",
+    "Thenn",
+    "Whitetree",
+    "Fist of the First Men",
+    "Milkwater",
+    "Antler River",
+    "Craster's Keep"
+   ],
+   "nights_watch": [
+    "Castle Black",
+    "Eastwatch-by-the-Sea",
+    "Shadow Tower",
+    "Greyguard",
+    "Icemark",
+    "Queensgate",
+    "Oakenshield"
+   ],
+   "north": [
+    "Winterfell",
+    "White Harbor",
+    "Deepwood Motte",
+    "Torrhen's Square",
+    "Hornwood",
+    "Castle Cerwyn",
+    "Moat Cailin"
+   ],
+   "iron_islands": [
+    "Pyke",
+    "Lordsport",
+    "Ten Towers",
+    "Hammerhorn",
+    "Blacktyde",
+    "Orkmont",
+    "Saltcliffe"
+   ],
+   "riverlands": [
+    "Riverrun",
+    "Harrenhal",
+    "The Twins",
+    "Seagard",
+    "Raventree Hall",
+    "Stone Hedge",
+    "Fairmarket"
+   ],
+   "vale": [
+    "The Eyrie",
+    "Gulltown",
+    "Runestone",
+    "Ironoaks",
+    "Longbow Hall",
+    "Redfort",
+    "Sisterton"
+   ],
+   "westerlands": [
+    "Casterly Rock",
+    "Lannisport",
+    "Golden Tooth",
+    "Ashemark",
+    "Crakehall",
+    "Kayce",
+    "Banefort"
+   ],
+   "crownlands": [
+    "King's Landing",
+    "Dragonstone",
+    "Duskendale",
+    "Rosby",
+    "Stokeworth",
+    "Driftmark",
+    "Claw Isle"
+   ],
+   "stormlands": [
+    "Storm's End",
+    "Griffin's Roost",
+    "Evenfall Hall",
+    "Rain House",
+    "Crow's Nest",
+    "Greenstone",
+    "Nightsong"
+   ],
+   "reach": [
+    "Highgarden",
+    "Oldtown",
+    "Horn Hill",
+    "Brightwater Keep",
+    "The Arbor",
+    "Cider Hall",
+    "Bitterbridge"
+   ],
+   "dorne": [
+    "Sunspear",
+    "Yronwood",
+    "Starfall",
+    "Skyreach",
+    "Hellholt",
+    "Godsgrace",
+    "Lemonwood"
+   ],
+   "meereen": [
+    "Meereen",
+    "Astapor",
+    "Yunkai",
+    "New Ghis",
+    "Vaes Dothrak",
+    "Volantis",
+    "Pentos"
+   ]
+  },
+  "lord_names": {
+   "free_folk": [
+    "Mance Rayder",
+    "Tormund Giantsbane",
+    "Ygritte",
+    "Styr",
+    "Varamyr Sixskins",
+    "Craster"
+   ],
+   "nights_watch": [
+    "Jeor Mormont",
+    "Jon Snow",
+    "Alliser Thorne",
+    "Bowen Marsh",
+    "Othell Yarwyck",
+    "Cotter Pyke"
+   ],
+   "north": [
+    "Robb Stark",
+    "Catelyn Stark",
+    "Rickard Karstark",
+    "Roose Bolton",
+    "Wyman Manderly",
+    "Galbart Glover"
+   ],
+   "iron_islands": [
+    "Balon Greyjoy",
+    "Asha Greyjoy",
+    "Victarion Greyjoy",
+    "Euron Greyjoy",
+    "Rodrik Harlaw",
+    "Dunstan Drumm"
+   ],
+   "riverlands": [
+    "Edmure Tully",
+    "Brynden Tully",
+    "Walder Frey",
+    "Jason Mallister",
+    "Tytos Blackwood",
+    "Jonos Bracken"
+   ],
+   "vale": [
+    "Lysa Arryn",
+    "Yohn Royce",
+    "Anya Waynwood",
+    "Horton Redfort",
+    "Lyn Corbray",
+    "Nestor Royce"
+   ],
+   "westerlands": [
+    "Tywin Lannister",
+    "Jaime Lannister",
+    "Kevan Lannister",
+    "Stafford Lannister",
+    "Gawen Westerling",
+    "Quenten Banefort"
+   ],
+   "crownlands": [
+    "Joffrey Baratheon",
+    "Cersei Lannister",
+    "Tyrion Lannister",
+    "Sandor Clegane",
+    "Bronn",
+    "Janos Slynt"
+   ],
+   "stormlands": [
+    "Renly Baratheon",
+    "Cortnay Penrose",
+    "Bryce Caron",
+    "Beric Dondarrion",
+    "Eldon Estermont",
+    "Gulian Swann"
+   ],
+   "reach": [
+    "Mace Tyrell",
+    "Olenna Tyrell",
+    "Willas Tyrell",
+    "Garlan Tyrell",
+    "Randyll Tarly",
+    "Paxter Redwyne"
+   ],
+   "dorne": [
+    "Doran Martell",
+    "Oberyn Martell",
+    "Arianne Martell",
+    "Quentyn Martell",
+    "Anders Yronwood",
+    "Edric Dayne"
+   ],
+   "meereen": [
+    "Daenerys Targaryen",
+    "Barristan Selmy",
+    "Jorah Mormont",
+    "Grey Worm",
+    "Missandei",
+    "Hizdahr zo Loraq"
+   ]
+  },
+  "soldier_names": {
+   "free_folk": [
+    "Sigorn",
+    "Harma",
+    "Ryk",
+    "Soren",
+    "Osha",
+    "Lenyl",
+    "Alfyn",
+    "Bruni",
+    "Torreg",
+    "Halleck",
+    "Dim",
+    "Sten"
+   ],
+   "nights_watch": [
+    "Grenn",
+    "Pyp",
+    "Edd",
+    "Sam",
+    "Dywen",
+    "Hobb",
+    "Mallador",
+    "Chett",
+    "Rast",
+    "Garth",
+    "Emrick",
+    "Satin"
+   ],
+   "north": [
+    "Bran",
+    "Rickon",
+    "Hodor",
+    "Jory",
+    "Rodrik",
+    "Wyl",
+    "Hullen",
+    "Vayon",
+    "Mikken",
+    "Alyn",
+    "Harwin",
+    "Cley"
+   ],
+   "iron_islands": [
+    "Dagmer",
+    "Andrik",
+    "Nute",
+    "Wex",
+    "Gorm",
+    "Harren",
+    "Lodos",
+    "Torgon",
+    "Urron",
+    "Sigtrygg",
+    "Ralf",
+    "Dagon"
+   ],
+   "riverlands": [
+    "Karyl",
+    "Marq",
+    "Lyle",
+    "Dafyn",
+    "Elwood",
+    "Norbert",
+    "Gerald",
+    "Aemon",
+    "Bryce",
+    "Cedric",
+    "Olyvar",
+    "Waltyr"
+   ],
+   "vale": [
+    "Albar",
+    "Benedar",
+    "Corwyn",
+    "Darnold",
+    "Eon",
+    "Falon",
+    "Gwayne",
+    "Horton",
+    "Jasper",
+    "Lyonel",
+    "Mychael",
+    "Osric"
+   ],
+   "westerlands": [
+    "Addam",
+    "Burton",
+    "Cedrik",
+    "Damon",
+    "Ethan",
+    "Garth",
+    "Harrold",
+    "Joff",
+    "Loren",
+    "Lancel",
+    "Martyn",
+    "Willem"
+   ],
+   "crownlands": [
+    "Allar",
+    "Cort",
+    "Dale",
+    "Deem",
+    "Eldred",
+    "Flement",
+    "Gyles",
+    "Hugh",
+    "Jacelyn",
+    "Morros",
+    "Osfryd",
+    "Tarrick"
+   ],
+   "stormlands": [
+    "Alesander",
+    "Donal",
+    "Errol",
+    "Gower",
+    "Harwood",
+    "Jon",
+    "Lomas",
+    "Meryn",
+    "Rolland",
+    "Simon",
+    "Tristan",
+    "Wendel"
+   ],
+   "reach": [
+    "Alekyne",
+    "Baelor",
+    "Colin",
+    "Desmond",
+    "Garth",
+    "Hobber",
+    "Igon",
+    "Leo",
+    "Olymer",
+    "Percival",
+    "Samwell",
+    "Tanton"
+   ],
+   "dorne": [
+    "Cletus",
+    "Dagos",
+    "Franklyn",
+    "Gulian",
+    "Harmen",
+    "Jordayne",
+    "Lucas",
+    "Manfrey",
+    "Ricasso",
+    "Tremond",
+    "Yandry",
+    "Mors"
+   ],
+   "meereen": [
+    "Stalwart",
+    "Hero",
+    "Marselen",
+    "Symon",
+    "Mollono",
+    "Rylona",
+    "Reznak",
+    "Skahaz",
+    "Grazdan",
+    "Yezzan",
+    "Belwas",
+    "Daario"
+   ],
+   "bandit": [
+    "Deserter",
+    "Broken Man",
+    "Wildling Raider",
+    "Mountain Clansman",
+    "Bravo",
+    "Sellsword"
+   ]
+  },
+  "troops": {
+   "free_folk_inf2": {
+    "atk": 2,
+    "hp": 4
+   },
+   "free_folk_cav2": {
+    "hp": -6
+   },
+   "nights_watch_arch2": {
+    "ranged": 2,
+    "range": 60
+   },
+   "nights_watch_inf2": {
+    "hp": 6,
+    "armor": 1
+   },
+   "north_inf2": {
+    "hp": 4,
+    "armor": 1
+   },
+   "north_cav2": {
+    "hp": 6
+   },
+   "iron_islands_inf2": {
+    "atk": 3
+   },
+   "iron_islands_cav2": {
+    "hp": -8
+   },
+   "riverlands_arch2": {
+    "ranged": 1,
+    "range": 30
+   },
+   "riverlands_inf2": {
+    "hp": 3
+   },
+   "vale_inf2": {
+    "armor": 2
+   },
+   "vale_cav2": {
+    "atk": 2,
+    "armor": 1
+   },
+   "westerlands_cav2": {
+    "atk": 2,
+    "hp": 8
+   },
+   "westerlands_inf2": {
+    "armor": 1
+   },
+   "crownlands_inf2": {
+    "armor": 1
+   },
+   "crownlands_cav2": {
+    "atk": 1
+   },
+   "stormlands_inf2": {
+    "hp": 4
+   },
+   "stormlands_cav2": {
+    "atk": 1
+   },
+   "reach_cav2": {
+    "hp": 6
+   },
+   "reach_inf2": {
+    "hp": 4
+   },
+   "dorne_cav1": {
+    "speed": 8
+   },
+   "dorne_cav2": {
+    "speed": 10
+   },
+   "dorne_inf2": {
+    "atk": 1
+   },
+   "meereen_inf2": {
+    "atk": 4,
+    "armor": 2,
+    "hp": 4
+   },
+   "meereen_cav2": {
+    "speed": 10
+   }
+  },
+  "items": {
+   "w_ice": {
+    "inherit": "w_great",
+    "price": 4200,
+    "atk": 16,
+    "crit": 8,
+    "q": 4
+   },
+   "w_longclaw": {
+    "inherit": "w_bastard",
+    "price": 3800,
+    "atk": 15,
+    "crit": 7,
+    "q": 4
+   },
+   "w_oathkeeper": {
+    "inherit": "w_long",
+    "price": 3600,
+    "atk": 14,
+    "crit": 7,
+    "q": 4
+   },
+   "w_widows_wail": {
+    "inherit": "w_long",
+    "price": 3600,
+    "atk": 14,
+    "crit": 7,
+    "q": 4
+   },
+   "w_dawn": {
+    "inherit": "w_great",
+    "price": 4500,
+    "atk": 16,
+    "crit": 8,
+    "q": 4
+   },
+   "w_lightbringer": {
+    "inherit": "w_great",
+    "price": 6000,
+    "atk": 18,
+    "crit": 9,
+    "q": 4
+   },
+   "w_heartsbane": {
+    "inherit": "w_great",
+    "price": 3400,
+    "atk": 14,
+    "crit": 6,
+    "q": 4
+   },
+   "w_lady_forlorn": {
+    "inherit": "w_long",
+    "price": 3200,
+    "atk": 13,
+    "crit": 6,
+    "q": 4
+   },
+   "w_red_rain": {
+    "inherit": "w_long",
+    "price": 3200,
+    "atk": 13,
+    "crit": 6,
+    "q": 4
+   },
+   "w_nightfall": {
+    "inherit": "w_long",
+    "price": 3000,
+    "atk": 13,
+    "crit": 6,
+    "q": 4
+   },
+   "w_valyrian_axe": {
+    "inherit": "w_axe",
+    "price": 2800,
+    "atk": 13,
+    "crit": 6,
+    "q": 4
+   },
+   "w_dornish_spear": {
+    "inherit": "w_spear",
+    "price": 900,
+    "atk": 9,
+    "reach": 20,
+    "q": 3
+   },
+   "w_arakh": {
+    "inherit": "w_sabre",
+    "price": 700,
+    "atk": 8,
+    "spd": 0.78,
+    "q": 3
+   },
+   "w_braavosi_blade": {
+    "inherit": "w_short",
+    "price": 1200,
+    "atk": 9,
+    "crit": 5,
+    "spd": 0.72,
+    "q": 3
+   },
+   "w_ironborn_axe": {
+    "inherit": "w_axe",
+    "price": 800,
+    "atk": 9,
+    "q": 3
+   },
+   "w_stormhammer": {
+    "inherit": "w_hammer",
+    "price": 1600,
+    "atk": 12,
+    "crit": 5,
+    "q": 3
+   },
+   "r_rangers_bow": {
+    "inherit": "r_long",
+    "price": 1400,
+    "ranged": 4,
+    "q": 3
+   },
+   "r_dragonbone": {
+    "inherit": "r_long",
+    "price": 3200,
+    "ranged": 6,
+    "q": 4
+   },
+   "r_goldwood": {
+    "inherit": "r_hunt",
+    "price": 900,
+    "ranged": 3,
+    "q": 3
+   },
+   "s_stark_shield": {
+    "inherit": "s_kite",
+    "price": 800,
+    "armor": 4,
+    "q": 3
+   },
+   "s_lannister_shield": {
+    "inherit": "s_heater",
+    "price": 850,
+    "armor": 4,
+    "q": 3
+   },
+   "s_targaryen_shield": {
+    "inherit": "s_heater",
+    "price": 900,
+    "armor": 4,
+    "q": 3
+   },
+   "s_martell_shield": {
+    "inherit": "s_round",
+    "price": 700,
+    "armor": 3,
+    "q": 3
+   },
+   "s_tully_shield": {
+    "inherit": "s_kite",
+    "price": 700,
+    "armor": 3,
+    "q": 3
+   },
+   "s_arryn_shield": {
+    "inherit": "s_kite",
+    "price": 750,
+    "armor": 3,
+    "q": 3
+   },
+   "s_baratheon_shield": {
+    "inherit": "s_heater",
+    "price": 800,
+    "armor": 4,
+    "q": 3
+   },
+   "s_tyrell_shield": {
+    "inherit": "s_heater",
+    "price": 800,
+    "armor": 4,
+    "q": 3
+   },
+   "s_greyjoy_shield": {
+    "inherit": "s_round",
+    "price": 650,
+    "armor": 3,
+    "q": 3
+   },
+   "a_kingsguard": {
+    "inherit": "a_plate",
+    "price": 4200,
+    "armor": 14,
+    "hp": 25,
+    "q": 4,
+    "cape": true
+   },
+   "a_nightswatch": {
+    "inherit": "a_mail",
+    "price": 900,
+    "armor": 8,
+    "hp": 10,
+    "q": 3
+   },
+   "a_valyrian_plate": {
+    "inherit": "a_plate",
+    "price": 5000,
+    "armor": 15,
+    "hp": 30,
+    "q": 4
+   },
+   "a_dornish_silk": {
+    "inherit": "a_tunic",
+    "price": 600,
+    "armor": 4,
+    "dodge": 8,
+    "q": 3
+   },
+   "a_ironborn_scale": {
+    "inherit": "a_scale",
+    "price": 1200,
+    "armor": 9,
+    "hp": 8,
+    "q": 3
+   },
+   "a_northern_gambeson": {
+    "inherit": "a_gambeson",
+    "price": 500,
+    "armor": 5,
+    "hp": 6,
+    "q": 3
+   },
+   "h_kingsguard_helm": {
+    "inherit": "h_great",
+    "price": 1200,
+    "armor": 7,
+    "hp": 8,
+    "q": 4
+   },
+   "h_dragonhelm": {
+    "inherit": "h_crest",
+    "price": 1500,
+    "armor": 6,
+    "hp": 6,
+    "q": 4
+   },
+   "h_dornish_turban": {
+    "inherit": "h_wrap",
+    "price": 300,
+    "armor": 2,
+    "dodge": 3,
+    "q": 3
+   },
+   "h_nightswatch_hood": {
+    "inherit": "h_hood",
+    "price": 250,
+    "armor": 2,
+    "hp": 4,
+    "q": 3
+   },
+   "m_sand_steed": {
+    "inherit": "m_courser",
+    "price": 900,
+    "speed": 1.2,
+    "hp": 10,
+    "q": 3,
+    "coat": "dun"
+   },
+   "m_northern_garron": {
+    "inherit": "m_war",
+    "price": 1100,
+    "speed": 1.05,
+    "hp": 20,
+    "q": 3,
+    "coat": "grey"
+   },
+   "m_dothraki_steed": {
+    "inherit": "m_courser",
+    "price": 1400,
+    "speed": 1.3,
+    "q": 4,
+    "coat": "black"
+   },
+   "t_dragon_egg": {
+    "inherit": "t_sigil",
+    "price": 5000,
+    "hp": 20,
+    "armor": 2,
+    "q": 4
+   },
+   "t_weirwood_sigil": {
+    "inherit": "t_sigil",
+    "price": 1200,
+    "hp": 10,
+    "q": 3
+   },
+   "t_raven_seal": {
+    "inherit": "t_amulet",
+    "price": 800,
+    "hp": 5,
+    "q": 3
+   },
+   "t_faceless_coin": {
+    "inherit": "t_ring",
+    "price": 2000,
+    "dodge": 5,
+    "q": 4
+   }
+  },
+  "goods": {
+   "furs": {
+    "price": 60
+   },
+   "amber": {
+    "price": 70
+   },
+   "wine": {
+    "price": 45
+   },
+   "stone": {
+    "price": 25
+   },
+   "grapes": {
+    "price": 30
+   }
+  },
+  "biome_goods": {
+   "snow": [
+    "furs",
+    "iron",
+    "meat"
+   ],
+   "forest": [
+    "wood",
+    "amber",
+    "furs"
+   ],
+   "grass": [
+    "grain",
+    "meat",
+    "cloth"
+   ],
+   "olive": [
+    "grapes",
+    "wine",
+    "spice"
+   ],
+   "steppe": [
+    "grain",
+    "meat",
+    "cloth"
+   ],
+   "east": [
+    "silk",
+    "spice",
+    "cloth"
+   ],
+   "arid": [
+    "salt",
+    "spice",
+    "stone"
+   ],
+   "desert": [
+    "spice",
+    "salt",
+    "stone"
+   ],
+   "jungle": [
+    "spice",
+    "silk",
+    "wood"
+   ]
+  },
+  "workshops": {
+   "furrier": {
+    "cost": 1800,
+    "input": "furs",
+    "units": 3,
+    "out": 55,
+    "upkeep": 10
+   },
+   "winery": {
+    "cost": 2000,
+    "input": "grapes",
+    "units": 3,
+    "out": 60,
+    "upkeep": 12
+   },
+   "amberworks": {
+    "cost": 2200,
+    "input": "amber",
+    "units": 3,
+    "out": 65,
+    "upkeep": 12
+   },
+   "stonemason": {
+    "cost": 1600,
+    "input": "stone",
+    "units": 4,
+    "out": 50,
+    "upkeep": 8
+   },
+   "smelter": {
+    "cost": 2400,
+    "input": "iron",
+    "units": 3,
+    "out": 75,
+    "upkeep": 15
+   }
+  },
+  "fief_buildings": {
+   "godswood": {
+    "cost": 800,
+    "days": 10,
+    "types": [
+     "castle",
+     "city"
+    ]
+   },
+   "maesters_tower": {
+    "cost": 1000,
+    "days": 12,
+    "types": [
+     "castle",
+     "city"
+    ]
+   },
+   "ravenry": {
+    "cost": 600,
+    "days": 8,
+    "types": [
+     "castle",
+     "city"
+    ]
+   },
+   "armory": {
+    "cost": 900,
+    "days": 10,
+    "types": [
+     "castle",
+     "city"
+    ]
+   },
+   "great_hall": {
+    "cost": 1200,
+    "days": 14,
+    "types": [
+     "castle",
+     "city"
+    ]
+   },
+   "watchtower": {
+    "cost": 500,
+    "days": 6,
+    "types": [
+     "village",
+     "castle",
+     "city"
+    ]
+   },
+   "sept": {
+    "cost": 700,
+    "days": 9,
+    "types": [
+     "village",
+     "castle",
+     "city"
+    ]
+   }
+  },
+  "lord_gear": {
+   "weapon": [
+    "w_short",
+    "w_long",
+    "w_bastard",
+    "w_ice"
+   ],
+   "armor": [
+    "a_coat",
+    "a_mail",
+    "a_plate",
+    "a_kingsguard"
+   ],
+   "helmet": [
+    "h_cap",
+    "h_nasal",
+    "h_great",
+    "h_kingsguard_helm"
+   ],
+   "horse": [
+    "m_pack",
+    "m_courser",
+    "m_war",
+    "m_destrier"
+   ],
+   "shield": [
+    "s_buckler",
+    "s_kite",
+    "s_heater",
+    "s_lord"
+   ]
+  },
+  "quests": {
+   "sk1": {
+    "title": "SQ_SK1",
+    "text": "SQ_SK1_T",
+    "goal": "none",
+    "day": 1
+   },
+   "sk2": {
+    "title": "SQ_SK2",
+    "text": "SQ_SK2_T",
+    "done": "SQ_SK2_D",
+    "after": [
+     "sk1"
+    ],
+    "goal": "visit",
+    "place": "King's Landing",
+    "reward": {
+     "gold": 150,
+     "xp": 50
+    }
+   },
+   "sk3": {
+    "title": "SQ_SK3",
+    "text": "SQ_SK3_T",
+    "done": "SQ_SK3_D",
+    "after": [
+     "sk2"
+    ],
+    "goal": "talk",
+    "lord": "Robb Stark",
+    "reward": {
+     "renown": 10
+    }
+   },
+   "sk4": {
+    "title": "SQ_SK4",
+    "text": "SQ_SK4_T",
+    "done": "SQ_SK4_D",
+    "after": [
+     "sk3"
+    ],
+    "goal": "deliver",
+    "good": "furs",
+    "n": 15,
+    "place": "Winterfell",
+    "days": 40,
+    "reward": {
+     "gold": 400,
+     "troops": {
+      "north_inf2": 3
+     }
+    }
+   },
+   "sk5": {
+    "title": "SQ_SK5",
+    "text": "SQ_SK5_T",
+    "done": "SQ_SK5_D",
+    "after": [
+     "sk4"
+    ],
+    "goal": "win",
+    "kind": "lord",
+    "n": 3,
+    "reward": {
+     "renown": 25,
+     "item": "w_longclaw"
+    }
+   },
+   "sk6": {
+    "title": "SQ_SK6",
+    "text": "SQ_SK6_T",
+    "done": "SQ_SK6_D",
+    "after": [
+     "sk5"
+    ],
+    "goal": "gold",
+    "n": 3000,
+    "place": "Casterly Rock",
+    "reward": {
+     "item": "s_lannister_shield",
+     "renown": 20
+    }
+   },
+   "sk7": {
+    "title": "SQ_SK7",
+    "text": "SQ_SK7_T",
+    "done": "SQ_SK7_D",
+    "after": [
+     "sk6"
+    ],
+    "goal": "talk",
+    "lord": "Daenerys Targaryen",
+    "reward": {
+     "item": "t_dragon_egg",
+     "xp": 200
+    }
+   },
+   "sk8": {
+    "title": "SQ_SK8",
+    "text": "SQ_SK8_T",
+    "done": "SQ_SK8_D",
+    "after": [
+     "sk7"
+    ],
+    "goal": "win",
+    "kind": "bandit",
+    "n": 5,
+    "reward": {
+     "gold": 1500,
+     "renown": 40
+    }
+   },
+   "sk9": {
+    "title": "SQ_SK9",
+    "text": "SQ_SK9_T",
+    "done": "SQ_SK9_D",
+    "after": [
+     "sk8"
+    ],
+    "goal": "renown",
+    "n": 300,
+    "reward": {
+     "item": "w_lightbringer",
+     "gold": 5000
+    }
+   }
+  }
+ },
+ "strings": {
+  "CULT_FREE_FOLK": {
+   "en": "Free Folk",
+   "tr": "Özgür Halk"
+  },
+  "KING_FREE_FOLK": {
+   "en": "The Free Folk",
+   "tr": "Özgür Halk"
+  },
+  "CULT_FREE_FOLK_DESC": {
+   "en": "Clans, raiders and wanderers who live beyond the Wall and bow to no king in the south.",
+   "tr": "Duvar'ın ötesinde yaşayan, güneyde hiçbir krala boyun eğmeyen klanlar, yağmacılar ve gezginler."
+  },
+  "T_FREE_FOLK_INF1": {
+   "en": "Free Folk Spear",
+   "tr": "Özgür Halk Mızrakçısı"
+  },
+  "T_FREE_FOLK_INF2": {
+   "en": "Free Folk Raider",
+   "tr": "Özgür Halk Yağmacısı"
+  },
+  "T_FREE_FOLK_ARCH1": {
+   "en": "Free Folk Bowman",
+   "tr": "Özgür Halk Okçusu"
+  },
+  "T_FREE_FOLK_ARCH2": {
+   "en": "Free Folk Hunter",
+   "tr": "Özgür Halk Avcısı"
+  },
+  "T_FREE_FOLK_CAV1": {
+   "en": "Free Folk Rider",
+   "tr": "Özgür Halk Atlısı"
+  },
+  "T_FREE_FOLK_CAV2": {
+   "en": "Free Folk Chieftain",
+   "tr": "Özgür Halk Reisi"
+  },
+  "CULT_NIGHTS_WATCH": {
+   "en": "Night's Watch",
+   "tr": "Gece Nöbeti"
+  },
+  "KING_NIGHTS_WATCH": {
+   "en": "The Night's Watch",
+   "tr": "Gece Nöbeti"
+  },
+  "CULT_NIGHTS_WATCH_DESC": {
+   "en": "Sworn brothers who man the Wall against the things that come with the cold.",
+   "tr": "Soğukla gelen şeylere karşı Duvar'ı tutan yeminli kardeşler."
+  },
+  "T_NIGHTS_WATCH_INF1": {
+   "en": "Watch Recruit",
+   "tr": "Nöbet Acemisi"
+  },
+  "T_NIGHTS_WATCH_INF2": {
+   "en": "Watch Brother",
+   "tr": "Nöbet Kardeşi"
+  },
+  "T_NIGHTS_WATCH_ARCH1": {
+   "en": "Watch Archer",
+   "tr": "Nöbet Okçusu"
+  },
+  "T_NIGHTS_WATCH_ARCH2": {
+   "en": "Watch Veteran Archer",
+   "tr": "Kıdemli Nöbet Okçusu"
+  },
+  "T_NIGHTS_WATCH_CAV1": {
+   "en": "Mounted Ranger",
+   "tr": "Atlı Kolcu"
+  },
+  "T_NIGHTS_WATCH_CAV2": {
+   "en": "First Ranger",
+   "tr": "Baş Kolcu"
+  },
+  "CULT_NORTH": {
+   "en": "The North",
+   "tr": "Kuzey"
+  },
+  "KING_NORTH": {
+   "en": "House Stark",
+   "tr": "Stark Hanedanı"
+  },
+  "CULT_NORTH_DESC": {
+   "en": "The old kingdom of the First Men: hard lands, old gods and long memories.",
+   "tr": "İlk İnsanların eski krallığı: sert topraklar, eski tanrılar ve uzun hafızalar."
+  },
+  "T_NORTH_INF1": {
+   "en": "Northern Levy",
+   "tr": "Kuzey Erleri"
+  },
+  "T_NORTH_INF2": {
+   "en": "Northern Infantry",
+   "tr": "Kuzey Piyadesi"
+  },
+  "T_NORTH_ARCH1": {
+   "en": "Northern Archer",
+   "tr": "Kuzey Okçusu"
+  },
+  "T_NORTH_ARCH2": {
+   "en": "Northern Longbow",
+   "tr": "Kuzey Uzun Yaycısı"
+  },
+  "T_NORTH_CAV1": {
+   "en": "Northern Rider",
+   "tr": "Kuzey Atlısı"
+  },
+  "T_NORTH_CAV2": {
+   "en": "Northern Knight",
+   "tr": "Kuzey Şövalyesi"
+  },
+  "CULT_IRON_ISLANDS": {
+   "en": "Iron Islands",
+   "tr": "Demir Adalar"
+  },
+  "KING_IRON_ISLANDS": {
+   "en": "House Greyjoy",
+   "tr": "Greyjoy Hanedanı"
+  },
+  "CULT_IRON_ISLANDS_DESC": {
+   "en": "Reavers of the Sunset Sea who take what they want with axe and sail.",
+   "tr": "Gün Batımı Denizi'nin, istediğini baltayla ve yelkenle alan yağmacıları."
+  },
+  "T_IRON_ISLANDS_INF1": {
+   "en": "Ironborn Thrall",
+   "tr": "Demirdoğumlu Kulu"
+  },
+  "T_IRON_ISLANDS_INF2": {
+   "en": "Ironborn Reaver",
+   "tr": "Demirdoğumlu Yağmacısı"
+  },
+  "T_IRON_ISLANDS_ARCH1": {
+   "en": "Ironborn Archer",
+   "tr": "Demirdoğumlu Okçusu"
+  },
+  "T_IRON_ISLANDS_ARCH2": {
+   "en": "Ironborn Bowman",
+   "tr": "Demirdoğumlu Yaycısı"
+  },
+  "T_IRON_ISLANDS_CAV1": {
+   "en": "Ironborn Raider",
+   "tr": "Demirdoğumlu Akıncısı"
+  },
+  "T_IRON_ISLANDS_CAV2": {
+   "en": "Ironborn Captain",
+   "tr": "Demirdoğumlu Kaptanı"
+  },
+  "CULT_RIVERLANDS": {
+   "en": "Riverlands",
+   "tr": "Nehir Toprakları"
+  },
+  "KING_RIVERLANDS": {
+   "en": "House Tully",
+   "tr": "Tully Hanedanı"
+  },
+  "CULT_RIVERLANDS_DESC": {
+   "en": "The green heart of Westeros, rich in rivers, harvests and grudges.",
+   "tr": "Westeros'un yeşil kalbi; nehirler, hasatlar ve kinlerle dolu."
+  },
+  "T_RIVERLANDS_INF1": {
+   "en": "Riverlands Levy",
+   "tr": "Nehir Erleri"
+  },
+  "T_RIVERLANDS_INF2": {
+   "en": "Riverlands Man-at-Arms",
+   "tr": "Nehir Zırhlı Askeri"
+  },
+  "T_RIVERLANDS_ARCH1": {
+   "en": "Riverlands Archer",
+   "tr": "Nehir Okçusu"
+  },
+  "T_RIVERLANDS_ARCH2": {
+   "en": "Riverlands Longbow",
+   "tr": "Nehir Uzun Yaycısı"
+  },
+  "T_RIVERLANDS_CAV1": {
+   "en": "Riverlands Rider",
+   "tr": "Nehir Atlısı"
+  },
+  "T_RIVERLANDS_CAV2": {
+   "en": "Riverlands Knight",
+   "tr": "Nehir Şövalyesi"
+  },
+  "CULT_VALE": {
+   "en": "The Vale",
+   "tr": "Vadi"
+  },
+  "KING_VALE": {
+   "en": "House Arryn",
+   "tr": "Arryn Hanedanı"
+  },
+  "CULT_VALE_DESC": {
+   "en": "A mountain kingdom ringed by peaks, held by knights and falcons.",
+   "tr": "Zirvelerle çevrili, şövalyeler ve şahinlerle tutulan bir dağ krallığı."
+  },
+  "T_VALE_INF1": {
+   "en": "Vale Levy",
+   "tr": "Vadi Erleri"
+  },
+  "T_VALE_INF2": {
+   "en": "Vale Man-at-Arms",
+   "tr": "Vadi Zırhlı Askeri"
+  },
+  "T_VALE_ARCH1": {
+   "en": "Vale Crossbow",
+   "tr": "Vadi Arbaletçisi"
+  },
+  "T_VALE_ARCH2": {
+   "en": "Vale Veteran Crossbow",
+   "tr": "Kıdemli Vadi Arbaletçisi"
+  },
+  "T_VALE_CAV1": {
+   "en": "Vale Lancer",
+   "tr": "Vadi Mızraklı Süvarisi"
+  },
+  "T_VALE_CAV2": {
+   "en": "Knight of the Eyrie",
+   "tr": "Kartal Yuvası Şövalyesi"
+  },
+  "CULT_WESTERLANDS": {
+   "en": "Westerlands",
+   "tr": "Batı Toprakları"
+  },
+  "KING_WESTERLANDS": {
+   "en": "House Lannister",
+   "tr": "Lannister Hanedanı"
+  },
+  "CULT_WESTERLANDS_DESC": {
+   "en": "Gold-rich hills and the wealthiest lords of the west.",
+   "tr": "Altın bakımından zengin tepeler ve batının en zengin lordları."
+  },
+  "T_WESTERLANDS_INF1": {
+   "en": "Westerlands Levy",
+   "tr": "Batı Erleri"
+  },
+  "T_WESTERLANDS_INF2": {
+   "en": "Westerlands Man-at-Arms",
+   "tr": "Batı Zırhlı Askeri"
+  },
+  "T_WESTERLANDS_ARCH1": {
+   "en": "Westerlands Crossbow",
+   "tr": "Batı Arbaletçisi"
+  },
+  "T_WESTERLANDS_ARCH2": {
+   "en": "Westerlands Veteran Crossbow",
+   "tr": "Kıdemli Batı Arbaletçisi"
+  },
+  "T_WESTERLANDS_CAV1": {
+   "en": "Westerlands Lancer",
+   "tr": "Batı Mızraklı Süvarisi"
+  },
+  "T_WESTERLANDS_CAV2": {
+   "en": "Westerlands Knight",
+   "tr": "Batı Şövalyesi"
+  },
+  "CULT_CROWNLANDS": {
+   "en": "Crownlands",
+   "tr": "Taç Toprakları"
+  },
+  "KING_CROWNLANDS": {
+   "en": "House Baratheon",
+   "tr": "Baratheon Hanedanı"
+  },
+  "CULT_CROWNLANDS_DESC": {
+   "en": "The lands around the Iron Throne, where power is won and lost.",
+   "tr": "Demir Taht'ın çevresindeki topraklar; gücün kazanıldığı ve kaybedildiği yer."
+  },
+  "T_CROWNLANDS_INF1": {
+   "en": "Gold Cloak",
+   "tr": "Altın Pelerinli"
+  },
+  "T_CROWNLANDS_INF2": {
+   "en": "King's Landing Guard",
+   "tr": "Kralın Şehri Muhafızı"
+  },
+  "T_CROWNLANDS_ARCH1": {
+   "en": "Crownlands Archer",
+   "tr": "Taç Toprakları Okçusu"
+  },
+  "T_CROWNLANDS_ARCH2": {
+   "en": "Crownlands Crossbow",
+   "tr": "Taç Toprakları Arbaletçisi"
+  },
+  "T_CROWNLANDS_CAV1": {
+   "en": "Crownlands Rider",
+   "tr": "Taç Toprakları Atlısı"
+  },
+  "T_CROWNLANDS_CAV2": {
+   "en": "Royal Knight",
+   "tr": "Kraliyet Şövalyesi"
+  },
+  "CULT_STORMLANDS": {
+   "en": "Stormlands",
+   "tr": "Fırtına Toprakları"
+  },
+  "KING_STORMLANDS": {
+   "en": "House Baratheon",
+   "tr": "Baratheon Hanedanı"
+  },
+  "CULT_STORMLANDS_DESC": {
+   "en": "Storm-lashed coasts and hard men who hold the southern marches.",
+   "tr": "Fırtınalarla dövülen kıyılar ve güney sınırlarını tutan sert adamlar."
+  },
+  "T_STORMLANDS_INF1": {
+   "en": "Stormlands Levy",
+   "tr": "Fırtına Erleri"
+  },
+  "T_STORMLANDS_INF2": {
+   "en": "Stormlands Man-at-Arms",
+   "tr": "Fırtına Zırhlı Askeri"
+  },
+  "T_STORMLANDS_ARCH1": {
+   "en": "Stormlands Archer",
+   "tr": "Fırtına Okçusu"
+  },
+  "T_STORMLANDS_ARCH2": {
+   "en": "Stormlands Longbow",
+   "tr": "Fırtına Uzun Yaycısı"
+  },
+  "T_STORMLANDS_CAV1": {
+   "en": "Stormlands Rider",
+   "tr": "Fırtına Atlısı"
+  },
+  "T_STORMLANDS_CAV2": {
+   "en": "Stormlands Knight",
+   "tr": "Fırtına Şövalyesi"
+  },
+  "CULT_REACH": {
+   "en": "The Reach",
+   "tr": "Bereket Diyarı"
+  },
+  "KING_REACH": {
+   "en": "House Tyrell",
+   "tr": "Tyrell Hanedanı"
+  },
+  "CULT_REACH_DESC": {
+   "en": "The fertile south-west, granary of the realm and home of chivalry.",
+   "tr": "Verimli güneybatı, diyarın tahıl ambarı ve şövalyeliğin yuvası."
+  },
+  "T_REACH_INF1": {
+   "en": "Reach Levy",
+   "tr": "Bereket Erleri"
+  },
+  "T_REACH_INF2": {
+   "en": "Reach Man-at-Arms",
+   "tr": "Bereket Zırhlı Askeri"
+  },
+  "T_REACH_ARCH1": {
+   "en": "Reach Archer",
+   "tr": "Bereket Okçusu"
+  },
+  "T_REACH_ARCH2": {
+   "en": "Reach Longbow",
+   "tr": "Bereket Uzun Yaycısı"
+  },
+  "T_REACH_CAV1": {
+   "en": "Reach Lancer",
+   "tr": "Bereket Mızraklı Süvarisi"
+  },
+  "T_REACH_CAV2": {
+   "en": "Knight of Highgarden",
+   "tr": "Yüksek Bahçe Şövalyesi"
+  },
+  "CULT_DORNE": {
+   "en": "Dorne",
+   "tr": "Dorne"
+  },
+  "KING_DORNE": {
+   "en": "House Martell",
+   "tr": "Martell Hanedanı"
+  },
+  "CULT_DORNE_DESC": {
+   "en": "The desert princedom that resisted dragons and remembers every insult.",
+   "tr": "Ejderhalara direnmiş ve her hakareti hatırlayan çöl prensliği."
+  },
+  "T_DORNE_INF1": {
+   "en": "Dornish Spear",
+   "tr": "Dorne Mızrakçısı"
+  },
+  "T_DORNE_INF2": {
+   "en": "Dornish Infantry",
+   "tr": "Dorne Piyadesi"
+  },
+  "T_DORNE_ARCH1": {
+   "en": "Dornish Archer",
+   "tr": "Dorne Okçusu"
+  },
+  "T_DORNE_ARCH2": {
+   "en": "Dornish Bowman",
+   "tr": "Dorne Yaycısı"
+  },
+  "T_DORNE_CAV1": {
+   "en": "Dornish Rider",
+   "tr": "Dorne Atlısı"
+  },
+  "T_DORNE_CAV2": {
+   "en": "Dornish Knight",
+   "tr": "Dorne Şövalyesi"
+  },
+  "CULT_MEEREEN": {
+   "en": "Meereen",
+   "tr": "Meereen"
+  },
+  "KING_MEEREEN": {
+   "en": "House Targaryen",
+   "tr": "Targaryen Hanedanı"
+  },
+  "CULT_MEEREEN_DESC": {
+   "en": "A queen's city across the narrow sea, held by freedmen and Unsullied.",
+   "tr": "Dar Deniz'in ötesinde, azatlılar ve Lekesizler tarafından tutulan bir kraliçe şehri."
+  },
+  "T_MEEREEN_INF1": {
+   "en": "Meereen Levy",
+   "tr": "Meereen Erleri"
+  },
+  "T_MEEREEN_INF2": {
+   "en": "Unsullied",
+   "tr": "Lekesizler"
+  },
+  "T_MEEREEN_ARCH1": {
+   "en": "Meereen Archer",
+   "tr": "Meereen Okçusu"
+  },
+  "T_MEEREEN_ARCH2": {
+   "en": "Meereen Veteran Archer",
+   "tr": "Kıdemli Meereen Okçusu"
+  },
+  "T_MEEREEN_CAV1": {
+   "en": "Dothraki Rider",
+   "tr": "Dothraki Atlısı"
+  },
+  "T_MEEREEN_CAV2": {
+   "en": "Dothraki Screamer",
+   "tr": "Dothraki Çığlıkçısı"
+  },
+  "IT_W_ICE": {
+   "en": "Ice",
+   "tr": "Buz"
+  },
+  "IT_W_LONGCLAW": {
+   "en": "Longclaw",
+   "tr": "Uzun Pençe"
+  },
+  "IT_W_OATHKEEPER": {
+   "en": "Oathkeeper",
+   "tr": "Yemin Bekçisi"
+  },
+  "IT_W_WIDOWS_WAIL": {
+   "en": "Widow's Wail",
+   "tr": "Dulun Feryadı"
+  },
+  "IT_W_DAWN": {
+   "en": "Dawn",
+   "tr": "Şafak"
+  },
+  "IT_W_LIGHTBRINGER": {
+   "en": "Lightbringer",
+   "tr": "Işık Getiren"
+  },
+  "IT_W_HEARTSBANE": {
+   "en": "Heartsbane",
+   "tr": "Kalp Zehri"
+  },
+  "IT_W_LADY_FORLORN": {
+   "en": "Lady Forlorn",
+   "tr": "Yaslı Leydi"
+  },
+  "IT_W_RED_RAIN": {
+   "en": "Red Rain",
+   "tr": "Kızıl Yağmur"
+  },
+  "IT_W_NIGHTFALL": {
+   "en": "Nightfall",
+   "tr": "Gece Çöküşü"
+  },
+  "IT_W_VALYRIAN_AXE": {
+   "en": "Valyrian Axe",
+   "tr": "Valyria Baltası"
+  },
+  "IT_W_DORNISH_SPEAR": {
+   "en": "Dornish Spear",
+   "tr": "Dorne Mızrağı"
+  },
+  "IT_W_ARAKH": {
+   "en": "Arakh",
+   "tr": "Arakh"
+  },
+  "IT_W_BRAAVOSI_BLADE": {
+   "en": "Braavosi Blade",
+   "tr": "Braavos Kılıcı"
+  },
+  "IT_W_IRONBORN_AXE": {
+   "en": "Ironborn Axe",
+   "tr": "Demirdoğumlu Baltası"
+  },
+  "IT_W_STORMHAMMER": {
+   "en": "Stormhammer",
+   "tr": "Fırtına Çekici"
+  },
+  "IT_R_RANGERS_BOW": {
+   "en": "Ranger's Bow",
+   "tr": "Kolcu Yayı"
+  },
+  "IT_R_DRAGONBONE": {
+   "en": "Dragonbone Bow",
+   "tr": "Ejder Kemiği Yay"
+  },
+  "IT_R_GOLDWOOD": {
+   "en": "Goldwood Bow",
+   "tr": "Altın Ağaç Yayı"
+  },
+  "IT_S_STARK_SHIELD": {
+   "en": "Stark Shield",
+   "tr": "Stark Kalkanı"
+  },
+  "IT_S_LANNISTER_SHIELD": {
+   "en": "Lannister Shield",
+   "tr": "Lannister Kalkanı"
+  },
+  "IT_S_TARGARYEN_SHIELD": {
+   "en": "Targaryen Shield",
+   "tr": "Targaryen Kalkanı"
+  },
+  "IT_S_MARTELL_SHIELD": {
+   "en": "Martell Shield",
+   "tr": "Martell Kalkanı"
+  },
+  "IT_S_TULLY_SHIELD": {
+   "en": "Tully Shield",
+   "tr": "Tully Kalkanı"
+  },
+  "IT_S_ARRYN_SHIELD": {
+   "en": "Arryn Shield",
+   "tr": "Arryn Kalkanı"
+  },
+  "IT_S_BARATHEON_SHIELD": {
+   "en": "Baratheon Shield",
+   "tr": "Baratheon Kalkanı"
+  },
+  "IT_S_TYRELL_SHIELD": {
+   "en": "Tyrell Shield",
+   "tr": "Tyrell Kalkanı"
+  },
+  "IT_S_GREYJOY_SHIELD": {
+   "en": "Greyjoy Shield",
+   "tr": "Greyjoy Kalkanı"
+  },
+  "IT_A_KINGSGUARD": {
+   "en": "Kingsguard Armor",
+   "tr": "Kral Muhafızı Zırhı"
+  },
+  "IT_A_NIGHTSWATCH": {
+   "en": "Night's Watch Armor",
+   "tr": "Gece Nöbeti Zırhı"
+  },
+  "IT_A_VALYRIAN_PLATE": {
+   "en": "Valyrian Plate",
+   "tr": "Valyria Zırhı"
+  },
+  "IT_A_DORNISH_SILK": {
+   "en": "Dornish Silk",
+   "tr": "Dorne İpeği"
+  },
+  "IT_A_IRONBORN_SCALE": {
+   "en": "Ironborn Scale",
+   "tr": "Demirdoğumlu Pul Zırhı"
+  },
+  "IT_A_NORTHERN_GAMBESON": {
+   "en": "Northern Gambeson",
+   "tr": "Kuzey Ceketi"
+  },
+  "IT_H_KINGSGUARD_HELM": {
+   "en": "Kingsguard Helm",
+   "tr": "Kral Muhafızı Miğferi"
+  },
+  "IT_H_DRAGONHELM": {
+   "en": "Dragonhelm",
+   "tr": "Ejder Miğferi"
+  },
+  "IT_H_DORNISH_TURBAN": {
+   "en": "Dornish Turban",
+   "tr": "Dorne Sarığı"
+  },
+  "IT_H_NIGHTSWATCH_HOOD": {
+   "en": "Night's Watch Hood",
+   "tr": "Gece Nöbeti Kapüşonu"
+  },
+  "IT_M_SAND_STEED": {
+   "en": "Sand Steed",
+   "tr": "Kum Atı"
+  },
+  "IT_M_NORTHERN_GARRON": {
+   "en": "Northern Garron",
+   "tr": "Kuzey Garronu"
+  },
+  "IT_M_DOTHRAKI_STEED": {
+   "en": "Dothraki Steed",
+   "tr": "Dothraki Atı"
+  },
+  "IT_T_DRAGON_EGG": {
+   "en": "Dragon Egg",
+   "tr": "Ejder Yumurtası"
+  },
+  "IT_T_WEIRWOOD_SIGIL": {
+   "en": "Weirwood Sigil",
+   "tr": "Kutsal Ağaç Mührü"
+  },
+  "IT_T_RAVEN_SEAL": {
+   "en": "Raven Seal",
+   "tr": "Kuzgun Mührü"
+  },
+  "IT_T_FACELESS_COIN": {
+   "en": "Faceless Coin",
+   "tr": "Yüzsüzler Sikkesi"
+  },
+  "G_FURS": {
+   "en": "Furs",
+   "tr": "Kürk"
+  },
+  "G_AMBER": {
+   "en": "Amber",
+   "tr": "Kehribar"
+  },
+  "G_WINE": {
+   "en": "Wine",
+   "tr": "Şarap"
+  },
+  "G_STONE": {
+   "en": "Stone",
+   "tr": "Taş"
+  },
+  "G_GRAPES": {
+   "en": "Grapes",
+   "tr": "Üzüm"
+  },
+  "BLDG_GODSWOOD": {
+   "en": "Godswood",
+   "tr": "Tanrı Korusu"
+  },
+  "BLDG_D_GODSWOOD": {
+   "en": "A grove of old trees where the old gods are worshipped.",
+   "tr": "Eski tanrılara tapılan, yaşlı ağaçlarla dolu bir koru."
+  },
+  "BLDG_MAESTERS_TOWER": {
+   "en": "Maester's Tower",
+   "tr": "Üstat Kulesi"
+  },
+  "BLDG_D_MAESTERS_TOWER": {
+   "en": "A tower for healing, letters and counsel.",
+   "tr": "Şifa, yazı ve öğüt için bir kule."
+  },
+  "BLDG_RAVENRY": {
+   "en": "Ravenry",
+   "tr": "Kuzgunluk"
+  },
+  "BLDG_D_RAVENRY": {
+   "en": "A rookery for the ravens that carry your words.",
+   "tr": "Sözlerini taşıyan kuzgunların yuvası."
+  },
+  "BLDG_ARMORY": {
+   "en": "Armory",
+   "tr": "Silahhane"
+  },
+  "BLDG_D_ARMORY": {
+   "en": "Racks of steel to arm your household.",
+   "tr": "Hanedanını silahlandıracak çelik rafları."
+  },
+  "BLDG_GREAT_HALL": {
+   "en": "Great Hall",
+   "tr": "Büyük Salon"
+  },
+  "BLDG_D_GREAT_HALL": {
+   "en": "The hall where your banner men eat and swear.",
+   "tr": "Sancak beylerinin yiyip yemin ettiği salon."
+  },
+  "BLDG_WATCHTOWER": {
+   "en": "Watchtower",
+   "tr": "Gözcü Kulesi"
+  },
+  "BLDG_D_WATCHTOWER": {
+   "en": "A tower to watch the roads and the horizon.",
+   "tr": "Yolları ve ufku gözleyen bir kule."
+  },
+  "BLDG_SEPT": {
+   "en": "Sept",
+   "tr": "Yediler Tapınağı"
+  },
+  "BLDG_D_SEPT": {
+   "en": "A sept for the Faith of the Seven.",
+   "tr": "Yedi İnancı için bir tapınak."
+  },
+  "SQ_SK1": {
+   "en": "The Death of a King",
+   "tr": "Bir Kralın Ölümü"
+  },
+  "SQ_SK1_T": {
+   "en": "King Robert is dead. The realm tears itself apart over who should sit the Iron Throne.",
+   "tr": "Kral Robert öldü. Diyar, Demir Taht'a kimin oturacağı yüzünden parçalanıyor."
+  },
+  "SQ_SK2": {
+   "en": "The Hand's Summons",
+   "tr": "El'in Çağrısı"
+  },
+  "SQ_SK2_T": {
+   "en": "A raven calls you to King's Landing. The court wants every sword it can count.",
+   "tr": "Bir kuzgun seni Kralın Şehri'ne çağırıyor. Saray, sayabildiği her kılıcı istiyor."
+  },
+  "SQ_SK2_D": {
+   "en": "The queen's court is a nest of knives, but the pay is good.",
+   "tr": "Kraliçenin sarayı bıçak yuvası, ama ödeme iyi."
+  },
+  "SQ_SK3": {
+   "en": "The King in the North",
+   "tr": "Kuzeydeki Kral"
+  },
+  "SQ_SK3_T": {
+   "en": "Robb Stark has marched south. Speak with him before the war swallows the riverlands.",
+   "tr": "Robb Stark güneye yürüdü. Savaş nehir topraklarını yutmadan onunla konuş."
+  },
+  "SQ_SK3_D": {
+   "en": "The young wolf remembers his father's friends.",
+   "tr": "Genç kurt, babasının dostlarını hatırlıyor."
+  },
+  "SQ_SK4": {
+   "en": "Winter Stores",
+   "tr": "Kış Zahiresi"
+  },
+  "SQ_SK4_T": {
+   "en": "Winterfell's cellars are thin. Bring fifteen furs to Winterfell before the first snow.",
+   "tr": "Kıştepe'nin mahzenleri boş. İlk kar yağmadan Kıştepe'ye on beş kürk götür."
+  },
+  "SQ_SK4_D": {
+   "en": "The North pays its debts.",
+   "tr": "Kuzey borcunu öder."
+  },
+  "SQ_SK5": {
+   "en": "Steel and Snow",
+   "tr": "Çelik ve Kar"
+  },
+  "SQ_SK5_T": {
+   "en": "Three lords must learn your name. Defeat their armies in the field.",
+   "tr": "Üç lord adını öğrenmeli. Ordularını sahada yen."
+  },
+  "SQ_SK5_D": {
+   "en": "They know you now.",
+   "tr": "Artık seni tanıyorlar."
+  },
+  "SQ_SK6": {
+   "en": "A Lannister's Price",
+   "tr": "Bir Lannister'ın Bedeli"
+  },
+  "SQ_SK6_T": {
+   "en": "A sellsword company can be bought in Casterly Rock for three thousand gold.",
+   "tr": "Casterly Rock'ta üç bin altına bir paralı asker bölüğü satın alınabilir."
+  },
+  "SQ_SK6_D": {
+   "en": "Gold buys steel, and steel buys silence.",
+   "tr": "Altın çelik alır, çelik sessizlik."
+  },
+  "SQ_SK7": {
+   "en": "The Dragon's Answer",
+   "tr": "Ejderhanın Cevabı"
+  },
+  "SQ_SK7_T": {
+   "en": "Across the narrow sea, a Targaryen queen gathers an army. Find her in Meereen.",
+   "tr": "Dar Deniz'in ötesinde bir Targaryen kraliçesi ordu topluyor. Onu Meereen'de bul."
+  },
+  "SQ_SK7_D": {
+   "en": "Fire has returned to the world.",
+   "tr": "Ateş dünyaya geri döndü."
+  },
+  "SQ_SK8": {
+   "en": "The Long Night",
+   "tr": "Uzun Gece"
+  },
+  "SQ_SK8_T": {
+   "en": "Deserters and wildlings swarm the roads. Win five battles against them.",
+   "tr": "Firariler ve yabaniler yolları sardı. Onlara karşı beş savaş kazan."
+  },
+  "SQ_SK8_D": {
+   "en": "The roads are quieter, for now.",
+   "tr": "Yollar şimdilik daha sessiz."
+  },
+  "SQ_SK9": {
+   "en": "A Song of Ice and Fire",
+   "tr": "Buz ve Ateşin Şarkısı"
+  },
+  "SQ_SK9_T": {
+   "en": "Reach three hundred renown and the great houses will have to choose: bend the knee or burn.",
+   "tr": "Üç yüz üne ulaş; büyük hanedanlar seçmek zorunda kalacak: diz çökmek ya da yanmak."
+  },
+  "SQ_SK9_D": {
+   "en": "The singers will have a song for this.",
+   "tr": "Ozanların bunun için bir şarkısı olacak."
+  }
+ }
+}
