@@ -65,18 +65,19 @@
     "tr": "Yedi Krallık"
    },
    "author": "albayemre-maker",
-   "version": "1.2",
+   "version": "2.0",
    "tags": [
     "fan",
     "total conversion",
     "westeros",
-    "story"
+    "story",
+    "art"
    ],
    "description": {
-    "en": "Fan-made total conversion of Westeros during the War of the Five Kings: 12 realms, 84 settlements, 72 lords, Valyrian steel, house shields, harbours on both sides of the Narrow Sea (ships to Essos, needs game 2.5) and a nine-step storyline. Unofficial; all names belong to their rights holders.",
-    "tr": "Beş Kral Savaşı sırasında Westeros'un hayran yapımı dönüşümü: 12 krallık, 84 yerleşim, 72 lord, Valyrian çeliği, hanedan kalkanları, Dar Deniz'in iki yakasında limanlar (Essos'a gemiyle, oyun 2.5 gerekir) ve dokuz adımlı hikâye. Resmî değildir; tüm isimler hak sahiplerine aittir."
+    "en": "Game of Thrones / Westeros total conversion (v2.0): reworked Westeros & Narrow Sea map, 12 realms, 84 settlements, 72 lords, 9 iconic tavern companions, 65+ Valyrian steel & house items, custom GoT lords' gear, castles, Wildfire Trebuchet, hand-painted art pack (castles, 12 faction warriors, house shields & Valyrian weapons) and a 9-step War of the Five Kings storyline. Unofficial; all names belong to their rights holders.",
+    "tr": "Game of Thrones / Westeros tam dönüşüm modu (v2.0): yenilenmiş Westeros ve Dar Deniz haritası, 12 krallık, 84 yerleşim, 72 lord, 9 ikonik han yoldaşı, 65+ Valyria çeliği ve hanedan eşyası, özel lord teçhizatları, kale yapıları, Çılgın Ateş Mancınığı, el boyaması sanat paketi (kaleler, 12 fraksiyon savaşçısı, hanedan kalkanları ve Valyria silahları) ve 9 adımlı Beş Kral Savaşı hikâyesi. Resmî değildir; tüm isimler hak sahiplerine aittir."
    },
-   "url": "https://raw.githubusercontent.com/albayemre-maker/throneborn-mods/main/mods/seven_kingdoms.json"
+   "url": "https://raw.githubusercontent.com/albayemre-maker/throneborn-mods/main/mods/seven_kingdoms.zip"
   }
  ]
 }
