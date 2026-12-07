@@ -69,6 +69,7 @@ Zip'lerken `mod.json` zip'in en üstünde ya da tek bir klasörün içinde olabi
 | `format` | Hayır | Şimdilik hep `1`. |
 | `description` | Hayır | Listede adın altındaki açıklama. |
 | `world.seed` | Hayır | Bir sayı. Verirsen her yeni oyunda harita aynı şekilde çıkar. |
+| `world.layout` | Hayır | Oyun 3.9 ve sonrası. Yerleşimleri krallığının bölgesinde sabit bir yere koyar: `{"Winterfell": [0.45, 0.42]}`. Sayılar bölgenin eninde ve boyunda 0 ile 1 arası oran. Verilmeyen yerleşimler eskisi gibi rastgele dağılır; denize düşen yer en yakın karaya kayar. Sabit `seed` ile kullan. |
 | `replace` | Hayır | İçi önce tamamen boşaltılacak tablolar. Oyunun 16 krallığını silip kendi krallıklarını koymak için `cultures`, `places`, `lord_names`, `soldier_names` dördünü birlikte yaz. Sadece birkaç eşya ekleyen bir modda `replace` yazma. |
 | `tables` | Hayır | Asıl içerik: tablo adı → satırlar. |
 | `strings` | Hayır | Oyunda görünen bütün yazılar. |

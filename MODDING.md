@@ -31,6 +31,7 @@ and [`mods/ashen_crowns.json`](mods/ashen_crowns.json) (grim feudal). Copy one a
 | `id` | Lower-case letters, digits and `_`. Must be unique; installing a mod with the same id replaces it. |
 | `name`, `description` | Plain text or `{"en": ..., "tr": ...}`. |
 | `world.seed` | Optional. Every new game uses this map shape instead of a random one. |
+| `world.layout` | Optional, game 3.9+. Pins places inside their realm: `{"Winterfell": [0.45, 0.42], ...}`, x and y as fractions (0-1) of the realm's map region (its `grid` cell). Unpinned places are scattered as before; a pin in the sea is moved onto land. Best with a fixed `world.seed`. |
 | `world.sea` | Optional. Harbours, sea lanes and pirates, see [The sea](#the-sea). |
 | `replace` | Tables emptied before your rows are added (a total conversion). Leave a table out to add to or change the base game's rows instead. |
 | `tables` | Table name → rows by id. See below. |
