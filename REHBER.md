@@ -293,6 +293,8 @@ Hepsi **PNG**, **arka planı şeffaf**. Resmi olmayan her şey için oyun kendi 
 
 Yerleşim resmi çatı tipine göre seçilir: `deco` içinde `backflag` → `pagoda`; `helm` içinde `onion` → `onion`; `deco` içinde `robe` ya da `jewelry` → `dome`; diğerleri → `cone`.
 
+Oyun 3.9 ve sonrasında bir yerleşim resmini krallığın biyomuna göre de verebilirsin: `art/yer-<çatı>-<tür>-<biyom>.png` (örneğin karlı krallıkların kalesi için `art/yer-cone-castle-snow.png`). Varsa önce o kullanılır, yoksa biyomsuz resim.
+
 ## Modu telefona yükleme
 
 Oyun modu internetteki bir bağlantıdan indirir; telefondaki bir dosyadan doğrudan yükleme yok.

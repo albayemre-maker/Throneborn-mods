@@ -134,6 +134,8 @@ A step starts by itself on the first day its conditions are met, and shows its `
 
 To ship painted art, make a folder with `mod.json` and an `art/` folder laid out like the game's
 `art/` (for example `art/items/w_starblade.png`, `art/asker-sylvaran.png`), and zip it.
+Map icons are `art/yer-<roof>-<city|castle|village>.png`; from game 3.9 a biome variant
+`art/yer-<roof>-<type>-<biome>.png` (for example `yer-cone-castle-snow.png`) is used first for realms of that biome.
 Missing pictures fall back to the drawn art.
 
 ## Community Mods list
